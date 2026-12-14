@@ -31,7 +31,7 @@ jobs:
       - name: Prepare an unprivileged workspace
         run: |
           useradd --create-home tester
-          git archive --format=tar HEAD > /tmp/checkout.tar
+          git -c safe.directory="$GITHUB_WORKSPACE" archive --format=tar HEAD > /tmp/checkout.tar
           runuser -u tester -- tar -xf /tmp/checkout.tar -C /home/tester
       - name: Build IPhreeqc and run its C and C++ tests
         working-directory: /home/tester
