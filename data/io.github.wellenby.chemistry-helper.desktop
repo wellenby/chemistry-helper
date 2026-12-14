@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Chemistry Helper
+Comment=Explore aqueous solutions, pH and precipitates
+Comment[ru]=Изучайте водные растворы, pH и образование осадков
+Exec=chemistry-helper
+Icon=io.github.wellenby.chemistry-helper
+Terminal=false
+StartupNotify=true
+Categories=Education;Chemistry;
+Keywords=Chemistry;Acids;Bases;Salts;pH;Titration;Equilibrium;
+Keywords[ru]=Химия;Растворы;Кислоты;Основания;Соли;pH;Титрование;Равновесие;

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.wellenby.chemistry-helper</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <name>Chemistry Helper</name>
+  <summary>Explore pH and precipitation in aqueous solutions</summary>
+  <summary xml:lang="ru">Изучайте pH и образование осадков в водных растворах</summary>
+  <developer id="io.github.wellenby">
+    <name translate="no">wellenby</name>
+  </developer>
+  <description>
+    <p>Mix two solutions on screen and see how their proportions and temperature affect the calculated pH. Follow the curve, inspect dissolved species and compare the amounts of solids and carbon dioxide predicted at equilibrium.</p>
+    <p xml:lang="ru">Смешайте на экране два раствора и посмотрите, как их соотношение и температура влияют на расчётный pH. Изучите график, состав раствора и ожидаемое количество осадка и углекислого газа при равновесии.</p>
+    <ul>
+      <li>Search for substances by formula or by their English and Russian names</li>
+      <li xml:lang="ru">Ищите вещества по формуле, русскому или английскому названию</li>
+      <li>Calculate molar mass, dilutions and titration results</li>
+      <li xml:lang="ru">Рассчитывайте молярную массу, разбавление и результаты титрования</li>
+      <li>Export the inputs, results and plotted points to a CSV file</li>
+      <li xml:lang="ru">Сохраняйте исходные данные, результаты и точки графика в CSV</li>
+    </ul>
+    <p>The offline model uses IPhreeqc and a modified MINTEQ database. It is an educational tool. It cannot determine whether a real experiment is safe.</p>
+    <p xml:lang="ru">Учебная модель использует IPhreeqc и изменённую базу MINTEQ. Она работает без интернета. По её результатам нельзя судить о безопасности реального опыта.</p>
+  </description>
+  <launchable type="desktop-id">io.github.wellenby.chemistry-helper.desktop</launchable>
+  <url type="homepage">https://github.com/wellenby/chemistry-helper</url>
+  <url type="vcs-browser">https://github.com/wellenby/chemistry-helper</url>
+  <url type="bugtracker">https://github.com/wellenby/chemistry-helper/issues</url>
+  <content_rating type="oars-1.1"/>
+  <branding>
+    <color type="primary" scheme_preference="light">#e9dcff</color>
+    <color type="primary" scheme_preference="dark">#30254d</color>
+  </branding>
+  <supports>
+    <control>pointing</control>
+    <control>keyboard</control>
+  </supports>
+  <screenshots>
+    <screenshot type="default">
+      <image>https://raw.githubusercontent.com/wellenby/chemistry-helper/v1.1.0/screenshots/mixing-en.png</image>
+      <image xml:lang="ru">https://raw.githubusercontent.com/wellenby/chemistry-helper/v1.1.0/screenshots/mixing.png</image>
+      <caption>Inspect a pH curve as a precipitate forms</caption>
+      <caption xml:lang="ru">Образование осадка и график pH</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/wellenby/chemistry-helper/v1.1.0/screenshots/mixing-dark.png</image>
+      <image xml:lang="ru">https://raw.githubusercontent.com/wellenby/chemistry-helper/v1.1.0/screenshots/gas-ru.png</image>
+      <caption>Explore carbon dioxide release in dark mode</caption>
+      <caption xml:lang="ru">Выделение углекислого газа в тёмной теме</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/wellenby/chemistry-helper/v1.1.0/screenshots/titration-en.png</image>
+      <image xml:lang="ru">https://raw.githubusercontent.com/wellenby/chemistry-helper/v1.1.0/screenshots/titration.png</image>
+      <caption>Calculate an unknown concentration from a titration</caption>
+      <caption xml:lang="ru">Расчёт неизвестной концентрации по результатам титрования</caption>
+    </screenshot>
+  </screenshots>
+  <releases>
+    <release version="1.1.0" date="2026-12-14">
+      <description>
+        <p>Steep pH curves now use more samples near the endpoint. Search releases memory when closed, and the first launch follows your language preferences.</p>
+        <p xml:lang="ru">На крутых участках графика pH добавлены расчётные точки. После закрытия поиска освобождается память. При первом запуске учитывается язык системы.</p>
+      </description>
+    </release>
+  </releases>
+</component>

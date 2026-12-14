@@ -1,0 +1,4735 @@
+# MODIFIED DATABASE. This is a Chemistry Helper derivative of minteq.v4.dat.
+# Author of modifications: Chemistry Helper contributors
+# Date of modifications: 2026-12-13
+# Source: IPhreeqc 3.9.0-17591, database/minteq.v4.dat, distributed by USGS.
+# Changes: limit the aqueous system to the stock catalog and selected phases;
+# remove surfaces and solute redox reactions; keep the H/O water system;
+# make Fer (Fe II) and Amm (N -III) independent of Fe (III) and N (V);
+# restrict Co, Cu and Mn to II, S to VI and inorganic C to IV.
+# Retain the source constants of the selected equilibria and ionic parameters.
+# Rebuild with tools/build_database.py. Original distribution terms and disclaimer:
+# chemistry/native/NOTICE (in this directory). No endorsement by USGS is implied.
+
+SOLUTION_MASTER_SPECIES
+Alkalinity CO3-2 2 HCO3 61.0173
+E e- 1 0 0
+O H2O 0 O 16
+O(-2) H2O 0 O
+O(0) O2 0 O
+H H+ -1 H 1.0079
+H(0) H2 0 H
+H(1) H+ -1 H
+Acetate Acetate- 1 59.045 59.045
+Ag Ag+ 0 Ag 107.868
+Al Al+3 0 Al 26.9815
+B H3BO3 0 B 10.81
+Ba Ba+2 0 Ba 137.33
+Benzoate Benzoate- 0 121.116 121.116
+Br Br- 0 Br 79.904
+Butylamine Butylamine 1 73.138 73.138
+Butyrate Butyrate- 1 87.098 87.098
+C CO3-2 2 CO3 12.0111
+Ca Ca+2 0 Ca 40.078
+Citrate Citrate-3 2 189.102 189.102
+Cl Cl- 0 Cl 35.453
+Co Co+2 0 Co 58.9332
+Cu Cu+2 0 Cu 63.546
+Diethylamine Diethylamine 1 73.138 73.138
+Dimethylamine Dimethylamine 1 45.084 45.084
+Edta Edta-4 2 288.214 288.214
+Ethylenediamine Ethylenediamine 2 60.099 60.099
+Fer Fer+2 0 Fer 55.847
+Fe Fe+3 -2 Fe 55.847
+Formate Formate- 0 45.018 45.018
+Glutamate Glutamate-2 1 145.115 145.115
+Glycine Glycine- 1 74.059 74.059
+I I- 0 I 126.904
+Isobutyrate Isobutyrate- 1 87.098 87.098
+Isopropylamine Isopropylamine 1 59.111 59.111
+Isovalerate Isovalerate- 1 101.125 101.125
+K K+ 0 K 39.0983
+Li Li+ 0 Li 6.941
+Methylamine Methylamine 1 31.057 31.057
+Mg Mg+2 0 Mg 24.305
+Mn Mn+2 0 Mn 54.938
+Amm AmmH4+ 0 Amm 14.0067
+N NO3- 0 N 14.0067
+Na Na+ 0 Na 22.9898
+Ni Ni+2 0 Ni 58.69
+P PO4-3 2 P 30.9738
+Phthalate Phthalate-2 1 164.117 164.117
+Propionate Propionate- 1 73.072 73.072
+Propylamine Propylamine 1 59.111 59.111
+S SO4-2 0 SO4 32.066
+Salicylate Salicylate-2 1 136.107 136.107
+Sr Sr+2 0 Sr 87.62
+Tartarate Tartarate-2 0 148.072 148.072
+Trimethylamine Trimethylamine 1 59.111 59.111
+Valerate Valerate- 1 101.125 101.125
+Zn Zn+2 0 Zn 65.39
+
+SOLUTION_SPECIES
+e- = e-
+          log_k 0
+H2O = H2O
+          log_k 0
+Ag+ = Ag+
+          log_k 0
+Al+3 = Al+3
+          log_k 0
+H3BO3 = H3BO3
+          log_k 0
+Ba+2 = Ba+2
+          log_k 0
+Br- = Br-
+          log_k 0
+CO3-2 = CO3-2
+          log_k 0
+Ca+2 = Ca+2
+          log_k 0
+Cl- = Cl-
+          log_k 0
+Cu+2 = Cu+2
+          log_k 0
+Fe+3 = Fe+3
+          log_k 0
+H+ = H+
+          log_k 0
+I- = I-
+          log_k 0
+K+ = K+
+          log_k 0
+Li+ = Li+
+          log_k 0
+Mg+2 = Mg+2
+          log_k 0
+NO3- = NO3-
+          log_k 0
+Na+ = Na+
+          log_k 0
+Ni+2 = Ni+2
+          log_k 0
+PO4-3 = PO4-3
+          log_k 0
+SO4-2 = SO4-2
+          log_k 0
+Sr+2 = Sr+2
+          log_k 0
+Benzoate- = Benzoate-
+          log_k 0
+Zn+2 = Zn+2
+          log_k 0
+Diethylamine = Diethylamine
+          log_k 0
+Butylamine = Butylamine
+          log_k 0
+Methylamine = Methylamine
+          log_k 0
+Dimethylamine = Dimethylamine
+          log_k 0
+Ethylenediamine = Ethylenediamine
+          log_k 0
+Propylamine = Propylamine
+          log_k 0
+Isopropylamine = Isopropylamine
+          log_k 0
+Trimethylamine = Trimethylamine
+          log_k 0
+Citrate-3 = Citrate-3
+          log_k 0
+Edta-4 = Edta-4
+          log_k 0
+Propionate- = Propionate-
+          log_k 0
+Butyrate- = Butyrate-
+          log_k 0
+Isobutyrate- = Isobutyrate-
+          log_k 0
+Formate- = Formate-
+          log_k 0
+Isovalerate- = Isovalerate-
+          log_k 0
+Valerate- = Valerate-
+          log_k 0
+Acetate- = Acetate-
+          log_k 0
+Tartarate-2 = Tartarate-2
+          log_k 0
+Glycine- = Glycine-
+          log_k 0
+Salicylate-2 = Salicylate-2
+          log_k 0
+Glutamate-2 = Glutamate-2
+          log_k 0
+Phthalate-2 = Phthalate-2
+          log_k 0
+Fer+2 = Fer+2
+          log_k 0
+          -gamma 0 0
+Mn+2 = Mn+2
+          log_k 0
+          -gamma 0 0
+Co+2 = Co+2
+          log_k 0
+          -gamma 0 0
+2 H2O = O2 + 4 H+ + 4 e-
+          log_k -85.9951
+        -analytic 38.0229 7.99407E-3 -2.7655e+4 -1.4506e+1 199838.45
+2 H+ + 2 e- = H2
+        log_k -3.15
+        delta_h -1.759 kcal
+AmmH4+ = AmmH4+
+          log_k 0
+        -gamma 2.5 0
+H2O = OH- + H+
+          log_k -13.997
+          delta_h 55.81 kJ
+          -gamma 3.5 0
+                    #                  Id:        3300020
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.4
+                    #T and ionic strength:         0.00 25.0
+Al+3 + H2O = AlOH+2 + H+
+          log_k -4.997
+          delta_h 47.81 kJ
+          -gamma 5.4 0
+                    #                  Id:        303300
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        NIST46.3
+                    #T and ionic strength:         0.00 25.0
+Al+3 + 2 H2O = Al(OH)2+ + 2 H+
+          log_k -10.094
+          delta_h 0 kJ
+          -gamma 5.4 0
+                    #                  Id:        303301
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.00 25.0
+Al+3 + 3 H2O = Al(OH)3 + 3 H+
+          log_k -16.791
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        303303
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.00 25.0
+Al+3 + 4 H2O = Al(OH)4- + 4 H+
+          log_k -22.688
+          delta_h 173.24 kJ
+          -gamma 4.5 0
+                    #                  Id:        303302
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        NIST46.3
+                    #T and ionic strength:         0.00 25.0
+Zn+2 + H2O = ZnOH+ + H+
+          log_k -8.997
+          delta_h 55.81 kJ
+          -gamma 0 0
+                    #                  Id:        9503300
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        NIST46.3
+                    #T and ionic strength:         0.00 25.0
+Zn+2 + 2 H2O = Zn(OH)2 + 2 H+
+          log_k -17.794
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        9503301
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.00 25.0
+Zn+2 + 3 H2O = Zn(OH)3- + 3 H+
+          log_k -28.091
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        9503302
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.00 25.0
+Zn+2 + 4 H2O = Zn(OH)4-2 + 4 H+
+          log_k -40.488
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        9503303
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.00 25.0
+Cu+2 + H2O = CuOH+ + H+
+          log_k -7.497
+          delta_h 35.81 kJ
+          -gamma 4 0
+                    #                  Id:        2313300
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        NIST46.3
+                    #T and ionic strength:         0.00 25.0
+Cu+2 + 2 H2O = Cu(OH)2 + 2 H+
+          log_k -16.194
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2313301
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.00 25.0
+Cu+2 + 3 H2O = Cu(OH)3- + 3 H+
+          log_k -26.879
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2313302
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         1.00 25.0
+Cu+2 + 4 H2O = Cu(OH)4-2 + 4 H+
+          log_k -39.98
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2313303
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         1.00 25.0
+2 Cu+2 + 2 H2O = Cu2(OH)2+2 + 2 H+
+          log_k -10.594
+          delta_h 76.62 kJ
+          -gamma 0 0
+                    #                  Id:        2313304
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        NIST46.3
+                    #T and ionic strength:         0.00 25.0
+Ag+ + H2O = AgOH + H+
+          log_k -11.997
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        203300
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.00 25.0
+Ag+ + 2 H2O = Ag(OH)2- + 2 H+
+          log_k -24.004
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        203301
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.00 25.0
+Ni+2 + H2O = NiOH+ + H+
+          log_k -9.897
+          delta_h 51.81 kJ
+          -gamma 0 0
+                    #                  Id:        5403300
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        NIST46.3
+                    #T and ionic strength:         0.00 25.0
+Ni+2 + 2 H2O = Ni(OH)2 + 2 H+
+          log_k -18.994
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        5403301
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.00 25.0
+Ni+2 + 3 H2O = Ni(OH)3- + 3 H+
+          log_k -29.991
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        5403302
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.00 25.0
+Co+2 + H2O = CoOH+ + H+
+          log_k -9.697
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2003300
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.00 25.0
+Co+2 + 2 H2O = Co(OH)2 + 2 H+
+          log_k -18.794
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2003301
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.00 25.0
+Co+2 + 3 H2O = Co(OH)3- + 3 H+
+          log_k -31.491
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2003302
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.00 25.0
+Co+2 + 4 H2O = Co(OH)4-2 + 4 H+
+          log_k -46.288
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2003303
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.00 25.0
+2 Co+2 + H2O = Co2OH+3 + H+
+          log_k -10.997
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2003304
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.00 25.0
+4 Co+2 + 4 H2O = Co4(OH)4+4 + 4 H+
+          log_k -30.488
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2003306
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.00 25.0
+Co+2 + 2 H2O = CoOOH- + 3 H+
+          log_k -32.0915
+          delta_h 260.454 kJ
+          -gamma 0 0
+                    #                  Id:        2003305
+                    #        log K source:        NIST2.1.1
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:
+Fer+2 + H2O = FerOH+ + H+
+          log_k -9.397
+          delta_h 55.81 kJ
+          -gamma 5 0
+                    #                  Id:        2803300
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        NIST46.3
+                    #T and ionic strength:         0.00 25.0
+Fer+2 + 2 H2O = Fer(OH)2 + 2 H+
+          log_k -20.494
+          delta_h 119.62 kJ
+          -gamma 0 0
+                    #                  Id:        2803302
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        NIST46.3
+                    #T and ionic strength:         0.00 25.0
+Fer+2 + 3 H2O = Fer(OH)3- + 3 H+
+          log_k -28.991
+          delta_h 126.43 kJ
+          -gamma 5 0
+                    #                  Id:        2803301
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        NIST46.3
+                    #T and ionic strength:         0.00 25.0
+Fe+3 + H2O = FeOH+2 + H+
+          log_k -2.187
+          delta_h 41.81 kJ
+          -gamma 5 0
+                    #                  Id:        2813300
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        NIST46.3
+                    #T and ionic strength:         0.00 25.0
+Fe+3 + 2 H2O = Fe(OH)2+ + 2 H+
+          log_k -4.594
+          delta_h 0 kJ
+          -gamma 5.4 0
+                    #                  Id:        2813301
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.00 25.0
+Fe+3 + 3 H2O = Fe(OH)3 + 3 H+
+          log_k -12.56
+          delta_h 103.8 kJ
+          -gamma 0 0
+                    #                  Id:        2813302
+                    #        log K source:        Nord90
+                    #      Delta H source:        Nord90
+                    #T and ionic strength:         0.00 25.0
+Fe+3 + 4 H2O = Fe(OH)4- + 4 H+
+          log_k -21.588
+          delta_h 0 kJ
+          -gamma 5.4 0
+                    #                  Id:        2813303
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.00 25.0
+2 Fe+3 + 2 H2O = Fe2(OH)2+4 + 2 H+
+          log_k -2.854
+          delta_h 57.62 kJ
+          -gamma 0 0
+                    #                  Id:        2813304
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        NIST46.3
+                    #T and ionic strength:         0.00 25.0
+3 Fe+3 + 4 H2O = Fe3(OH)4+5 + 4 H+
+          log_k -6.288
+          delta_h 65.24 kJ
+          -gamma 0 0
+                    #                  Id:        2813305
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        NIST46.3
+                    #T and ionic strength:         0.00 25.0
+Mn+2 + H2O = MnOH+ + H+
+          log_k -10.597
+          delta_h 55.81 kJ
+          -gamma 5 0
+                    #                  Id:        4703300
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        NIST46.3
+                    #T and ionic strength:         0.00 25.0
+Mn+2 + 3 H2O = Mn(OH)3- + 3 H+
+          log_k -34.8
+          delta_h 0 kJ
+          -gamma 5 0
+                    #                  Id:        4703301
+                    #        log K source:        MTQ3.11
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:
+Mn+2 + 4 H2O = Mn(OH)4-2 + 4 H+
+          log_k -48.288
+          delta_h 0 kJ
+          -gamma 5 0
+                    #                  Id:        4703302
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.00 25.0
+Mg+2 + H2O = MgOH+ + H+
+          log_k -11.397
+          delta_h 67.81 kJ
+          -gamma 6.5 0
+                    #                  Id:        4603300
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        NIST46.3
+                    #T and ionic strength:         0.00 25.0
+Ca+2 + H2O = CaOH+ + H+
+          log_k -12.697
+          delta_h 64.11 kJ
+          -gamma 6 0
+                    #                  Id:        1503300
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        NIST46.3
+                    #T and ionic strength:         0.00 25.0
+Sr+2 + H2O = SrOH+ + H+
+          log_k -13.177
+          delta_h 60.81 kJ
+          -gamma 5 0
+                    #                  Id:        8003300
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        NIST46.3
+                    #T and ionic strength:         0.00 25.0
+Ba+2 + H2O = BaOH+ + H+
+          log_k -13.357
+          delta_h 60.81 kJ
+          -gamma 5 0
+                    #                  Id:        1003300
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        NIST46.3
+                    #T and ionic strength:         0.00 25.0
+Zn+2 + Cl- = ZnCl+
+          log_k 0.4
+          delta_h 5.4 kJ
+          -gamma 4 0
+                    #                  Id:        9501800
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        NIST46.3
+                    #T and ionic strength:         0.00 25.0
+Zn+2 + 2 Cl- = ZnCl2
+          log_k 0.6
+          delta_h 37 kJ
+          -gamma 0 0
+                    #                  Id:        9501801
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        NIST46.3
+                    #T and ionic strength:         0.00 25.0
+Zn+2 + 3 Cl- = ZnCl3-
+          log_k 0.5
+          delta_h 39.999 kJ
+          -gamma 4 0
+                    #                  Id:        9501802
+                    #        log K source:        MTQ3.11
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:
+Zn+2 + 4 Cl- = ZnCl4-2
+          log_k 0.199
+          delta_h 45.8566 kJ
+          -gamma 5 0
+                    #                  Id:        9501803
+                    #        log K source:        MTQ3.11
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:
+Zn+2 + H2O + Cl- = ZnOHCl + H+
+          log_k -7.48
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        9501804
+                    #        log K source:        MTQ3.11
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:
+Cu+2 + Cl- = CuCl+
+          log_k 0.2
+          delta_h 8.3 kJ
+          -gamma 4 0
+                    #                  Id:        2311800
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        NIST46.3
+                    #T and ionic strength:         0.00 25.0
+Cu+2 + 2 Cl- = CuCl2
+          log_k -0.26
+          delta_h 44.183 kJ
+          -gamma 0 0
+                    #                  Id:        2311801
+                    #        log K source:        SCD3.02 (1989 IPa)
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.00 25.0
+Cu+2 + 3 Cl- = CuCl3-
+          log_k -2.29
+          delta_h 57.279 kJ
+          -gamma 4 0
+                    #                  Id:        2311802
+                    #        log K source:        MTQ3.11
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:
+Cu+2 + 4 Cl- = CuCl4-2
+          log_k -4.59
+          delta_h 32.5515 kJ
+          -gamma 5 0
+                    #                  Id:        2311803
+                    #        log K source:        MTQ3.11
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:
+Ag+ + Cl- = AgCl
+          log_k 3.31
+          delta_h -12 kJ
+          -gamma 0 0
+                    #                  Id:        201800
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        NIST46.3
+                    #T and ionic strength:         0.00 25.0
+Ag+ + 2 Cl- = AgCl2-
+          log_k 5.25
+          delta_h -16 kJ
+          -gamma 0 0
+                    #                  Id:        201801
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        NIST46.3
+                    #T and ionic strength:         0.00 25.0
+Ag+ + 3 Cl- = AgCl3-2
+          log_k 5.2
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        201802
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.00 25.0
+Ag+ + 4 Cl- = AgCl4-3
+          log_k 5.51
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        201803
+                    #        log K source:        MTQ3.11
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:
+Ni+2 + Cl- = NiCl+
+          log_k 0.408
+          delta_h 2 kJ
+          -gamma 0 0
+                    #                  Id:        5401800
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        NIST46.3
+                    #T and ionic strength:         1.00 25.0
+Ni+2 + 2 Cl- = NiCl2
+          log_k -1.89
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        5401801
+                    #        log K source:        SCD3.02 (1989 IPa)
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.00 25.0
+Co+2 + Cl- = CoCl+
+          log_k 0.539
+          delta_h 2 kJ
+          -gamma 0 0
+                    #                  Id:        2001800
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.4
+                    #T and ionic strength:         0.50 25.0
+Fe+3 + Cl- = FeCl+2
+          log_k 1.48
+          delta_h 23 kJ
+          -gamma 5 0
+                    #                  Id:        2811800
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        NIST46.3
+                    #T and ionic strength:         0.00 25.0
+Fe+3 + 2 Cl- = FeCl2+
+          log_k 2.13
+          delta_h 0 kJ
+          -gamma 5 0
+                    #                  Id:        2811801
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.00 25.0
+Fe+3 + 3 Cl- = FeCl3
+          log_k 1.13
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2811802
+                    #        log K source:        Nord90
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.00 25.0
+Mn+2 + Cl- = MnCl+
+          log_k 0.1
+          delta_h 0 kJ
+          -gamma 5 0
+                    #                  Id:        4701800
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.00 20.0
+Mn+2 + 2 Cl- = MnCl2
+          log_k 0.25
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        4701801
+                    #        log K source:        Nord90
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.00 25.0
+Mn+2 + 3 Cl- = MnCl3-
+          log_k -0.31
+          delta_h 0 kJ
+          -gamma 5 0
+                    #                  Id:        4701802
+                    #        log K source:        Nord90
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.00 25.0
+Zn+2 + Br- = ZnBr+
+          log_k -0.07
+          delta_h 1 kJ
+          -gamma 0 0
+                    #                  Id:        9501300
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        NIST46.3
+                    #T and ionic strength:         0.00 25.0
+Zn+2 + 2 Br- = ZnBr2
+          log_k -0.98
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        9501301
+                    #        log K source:        MTQ3.11
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:
+Ag+ + Br- = AgBr
+          log_k 4.6
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        201300
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.00 25.0
+Ag+ + 2 Br- = AgBr2-
+          log_k 7.5
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        201301
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.00 25.0
+Ag+ + 3 Br- = AgBr3-2
+          log_k 8.1
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        201302
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.00 25.0
+Ni+2 + Br- = NiBr+
+          log_k 0.5
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        5401300
+                    #        log K source:        MTQ3.11
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:
+Zn+2 + I- = ZnI+
+          log_k -2.0427
+          delta_h -4 kJ
+          -gamma 0 0
+                    #                  Id:        9503800
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        NIST46.3
+                    #T and ionic strength:         3.00 25.0
+Zn+2 + 2 I- = ZnI2
+          log_k -1.69
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        9503801
+                    #        log K source:        MTQ3.11
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:
+Ag+ + I- = AgI
+          log_k 6.6
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        203800
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.00 18.0
+Ag+ + 2 I- = AgI2-
+          log_k 11.7
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        203801
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.00 18.0
+Ag+ + 3 I- = AgI3-2
+          log_k 12.6
+          delta_h -122 kJ
+          -gamma 0 0
+                    #                  Id:        203802
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        NIST46.3
+                    #T and ionic strength:         0.00 25.0
+Ag+ + 4 I- = AgI4-3
+          log_k 14.229
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        203803
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         2.00 25.0
+H+ + SO4-2 = HSO4-
+          log_k 1.99
+          delta_h 22 kJ
+          -gamma 4.5 0
+                    #                  Id:        3307320
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        NIST46.3
+                    #T and ionic strength:         0.00 25.0
+AmmH4+ + SO4-2 = AmmH4SO4-
+          log_k 1.03
+          delta_h 0 kJ
+          -gamma 5 0
+                    #                  Id:        4907320
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.00 25.0
+Al+3 + SO4-2 = AlSO4+
+          log_k 3.89
+          delta_h 28 kJ
+          -gamma 4.5 0
+                    #                  Id:        307320
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        NIST46.3
+                    #T and ionic strength:         0.00 25.0
+Al+3 + 2 SO4-2 = Al(SO4)2-
+          log_k 4.92
+          delta_h 11.9 kJ
+          -gamma 4.5 0
+                    #                  Id:        307321
+                    #        log K source:        Nord90
+                    #      Delta H source:        Nord90
+                    #T and ionic strength:         0.00 25.0
+Zn+2 + SO4-2 = ZnSO4
+          log_k 2.34
+          delta_h 6.2 kJ
+          -gamma 0 0
+                    #                  Id:        9507320
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        NIST46.3
+                    #T and ionic strength:         0.00 25.0
+Zn+2 + 2 SO4-2 = Zn(SO4)2-2
+          log_k 3.28
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        9507321
+                    #        log K source:        MTQ3.11
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:
+Cu+2 + SO4-2 = CuSO4
+          log_k 2.36
+          delta_h 8.7 kJ
+          -gamma 0 0
+                    #                  Id:        2317320
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        NIST46.3
+                    #T and ionic strength:         0.00 25.0
+Ag+ + SO4-2 = AgSO4-
+          log_k 1.3
+          delta_h 6.2 kJ
+          -gamma 0 0
+                    #                  Id:        207320
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        NIST46.3
+                    #T and ionic strength:         0.00 25.0
+Ni+2 + SO4-2 = NiSO4
+          log_k 2.3
+          delta_h 5.8 kJ
+          -gamma 0 0
+                    #                  Id:        5407320
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        NIST46.3
+                    #T and ionic strength:         0.00 25.0
+Ni+2 + 2 SO4-2 = Ni(SO4)2-2
+          log_k 0.82
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        5407321
+                    #        log K source:        SCD3.02 (1978 BLa)
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.00 25.0
+Co+2 + SO4-2 = CoSO4
+          log_k 2.3
+          delta_h 6.2 kJ
+          -gamma 0 0
+                    #                  Id:        2007320
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.4
+                    #T and ionic strength:         0.00 25.0
+Fer+2 + SO4-2 = FerSO4
+          log_k 2.39
+          delta_h 8 kJ
+          -gamma 0 0
+                    #                  Id:        2807320
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        NIST46.3
+                    #T and ionic strength:         0.00 25.0
+Fe+3 + SO4-2 = FeSO4+
+          log_k 4.05
+          delta_h 25 kJ
+          -gamma 5 0
+                    #                  Id:        2817320
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        NIST46.3
+                    #T and ionic strength:         0.00 25.0
+Fe+3 + 2 SO4-2 = Fe(SO4)2-
+          log_k 5.38
+          delta_h 19.2 kJ
+          -gamma 0 0
+                    #                  Id:        2817321
+                    #        log K source:        Nord90
+                    #      Delta H source:        Nord90
+                    #T and ionic strength:         0.00 25.0
+Mn+2 + SO4-2 = MnSO4
+          log_k 2.25
+          delta_h 8.7 kJ
+          -gamma 0 0
+                    #                  Id:        4707320
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        NIST46.3
+                    #T and ionic strength:         0.00 25.0
+Mg+2 + SO4-2 = MgSO4
+          log_k 2.26
+          delta_h 5.8 kJ
+          -gamma 0 0
+                    #                  Id:        4607320
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        NIST46.3
+                    #T and ionic strength:         0.00 25.0
+Ca+2 + SO4-2 = CaSO4
+          log_k 2.36
+          delta_h 7.1 kJ
+          -gamma 0 0
+                    #                  Id:        1507320
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        NIST46.3
+                    #T and ionic strength:         0.00 25.0
+Sr+2 + SO4-2 = SrSO4
+          log_k 2.3
+          delta_h 8 kJ
+          -gamma 0 0
+                    #                  Id:        8007321
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.4
+                    #T and ionic strength:         0.00 25.0
+Li+ + SO4-2 = LiSO4-
+          log_k 0.64
+          delta_h 0 kJ
+          -gamma 5 0
+                    #                  Id:        4407320
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        NIST46.3
+                    #T and ionic strength:         0.00 25.0
+Na+ + SO4-2 = NaSO4-
+          log_k 0.73
+          delta_h 1 kJ
+          -gamma 5.4 0
+                    #                  Id:        5007320
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        NIST46.3
+                    #T and ionic strength:         0.00 25.0
+K+ + SO4-2 = KSO4-
+          log_k 0.85
+          delta_h 4.1 kJ
+          -gamma 5.4 0
+                    #                  Id:        4107320
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        NIST46.3
+                    #T and ionic strength:         0.00 25.0
+AmmH4+ = AmmH3 + H+
+          log_k -9.244
+          delta_h 52 kJ
+          -gamma 0 0
+                    #                  Id:        3304900
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        NIST46.3
+                    #T and ionic strength:         0.00 25.0
+Ag+ + AmmH4+ = AgAmmH3+ + H+
+          log_k -5.934
+          delta_h -72 kJ
+          -gamma 0 0
+                    #                  Id:        204901
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.4
+                    #T and ionic strength:         0.00 25.0
+Ag+ + 2 AmmH4+ = Ag(AmmH3)2+ + 2 H+
+          log_k -11.268
+          delta_h -160 kJ
+          -gamma 0 0
+                    #                  Id:        204902
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.4
+                    #T and ionic strength:         0.00 25.0
+Cu+2 + AmmH4+ = CuAmmH3+2 + H+
+          log_k -5.234
+          delta_h -72 kJ
+          -gamma 0 0
+                    #                  Id:        2314901
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.4
+                    #T and ionic strength:         0.00 25.0
+Ni+2 + AmmH4+ = NiAmmH3+2 + H+
+          log_k -6.514
+          delta_h -67 kJ
+          -gamma 0 0
+                    #                  Id:        5404901
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.4
+                    #T and ionic strength:         0.10 25.0
+Ni+2 + 2 AmmH4+ = Ni(AmmH3)2+2 + 2 H+
+          log_k -13.598
+          delta_h -111.6 kJ
+          -gamma 0 0
+                    #                  Id:        5404902
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.4
+                    #T and ionic strength:         0.10 25.0
+Co+2 + AmmH4+ = Co(AmmH3)+2 + H+
+          log_k -7.164
+          delta_h -65 kJ
+          -gamma 0 0
+                    #                  Id:        2004900
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.4
+                    #T and ionic strength:         0.10 25.0
+Co+2 + 2 AmmH4+ = Co(AmmH3)2+2 + 2 H+
+          log_k -14.778
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2004901
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         2.00 25.0
+Co+2 + 3 AmmH4+ = Co(AmmH3)3+2 + 3 H+
+          log_k -22.922
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2004902
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         2.00 25.0
+Co+2 + 4 AmmH4+ = Co(AmmH3)4+2 + 4 H+
+          log_k -31.446
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2004903
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         2.00 30.0
+Co+2 + 5 AmmH4+ = Co(AmmH3)5+2 + 5 H+
+          log_k -40.47
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2004904
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         2.00 30.0
+Ca+2 + AmmH4+ = CaAmmH3+2 + H+
+          log_k -9.144
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        1504901
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.50 25.0
+Ca+2 + 2 AmmH4+ = Ca(AmmH3)2+2 + 2 H+
+          log_k -18.788
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        1504902
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.50 25.0
+Sr+2 + AmmH4+ = SrAmmH3+2 + H+
+          log_k -9.344
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        8004901
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.50 25.0
+Ba+2 + AmmH4+ = BaAmmH3+2 + H+
+          log_k -9.444
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        1004901
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.50 25.0
+Cu+2 + NO3- = CuNO3+
+          log_k 0.5
+          delta_h -4.1 kJ
+          -gamma 0 0
+                    #                  Id:        2314921
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.4
+                    #T and ionic strength:         0.00 25.0
+Cu+2 + 2 NO3- = Cu(NO3)2
+          log_k -0.4
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2314922
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.00 25.0
+Zn+2 + NO3- = ZnNO3+
+          log_k 0.4
+          delta_h -4.6 kJ
+          -gamma 0 0
+                    #                  Id:        9504921
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.4
+                    #T and ionic strength:         0.00 25.0
+Zn+2 + 2 NO3- = Zn(NO3)2
+          log_k -0.3
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        9504922
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.00 25.0
+Ag+ + NO3- = AgNO3
+          log_k -0.1
+          delta_h 22.6 kJ
+          -gamma 0 0
+                    #                  Id:        204920
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        NIST46.3
+                    #T and ionic strength:         0.00 25.0
+Ni+2 + NO3- = NiNO3+
+          log_k 0.4
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        5404921
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.00 25.0
+Co+2 + NO3- = CoNO3+
+          log_k 0.2
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2004921
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.00 25.0
+Co+2 + 2 NO3- = Co(NO3)2
+          log_k 0.5085
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2004922
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.50 25.0
+Fe+3 + NO3- = FeNO3+2
+          log_k 1
+          delta_h -37 kJ
+          -gamma 0 0
+                    #                  Id:        2814921
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.4
+                    #T and ionic strength:         0.00 25.0
+Mn+2 + NO3- = MnNO3+
+          log_k 0.2
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        4704921
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.00 25.0
+Mn+2 + 2 NO3- = Mn(NO3)2
+          log_k 0.6
+          delta_h -1.6569 kJ
+          -gamma 0 0
+                    #                  Id:        4704920
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.00 25.0
+Ca+2 + NO3- = CaNO3+
+          log_k 0.5
+          delta_h -5.4 kJ
+          -gamma 0 0
+                    #                  Id:        1504921
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.4
+                    #T and ionic strength:         0.00 25.0
+Sr+2 + NO3- = SrNO3+
+          log_k 0.6
+          delta_h -10 kJ
+          -gamma 0 0
+                    #                  Id:        8004921
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.4
+                    #T and ionic strength:         0.00 25.0
+Ba+2 + NO3- = BaNO3+
+          log_k 0.7
+          delta_h -13 kJ
+          -gamma 0 0
+                    #                  Id:        1004921
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.4
+                    #T and ionic strength:         0.00 25.0
+H+ + PO4-3 = HPO4-2
+          log_k 12.375
+          delta_h -15 kJ
+          -gamma 5 0
+                    #                  Id:        3305800
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        NIST46.3
+                    #T and ionic strength:         0.00 25.0
+2 H+ + PO4-3 = H2PO4-
+          log_k 19.573
+          delta_h -18 kJ
+          -gamma 5.4 0
+                    #                  Id:        3305801
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        NIST46.3
+                    #T and ionic strength:         0.00 25.0
+3 H+ + PO4-3 = H3PO4
+          log_k 21.721
+          delta_h -10.1 kJ
+          -gamma 0 0
+                    #                  Id:        3305802
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        NIST46.3
+                    #T and ionic strength:         0.00 25.0
+Co+2 + H+ + PO4-3 = CoHPO4
+          log_k 15.4128
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2005800
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.10 25.0
+Fer+2 + 2 H+ + PO4-3 = FerH2PO4+
+          log_k 22.273
+          delta_h 0 kJ
+          -gamma 5.4 0
+                    #                  Id:        2805800
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.00 25.0
+Fer+2 + H+ + PO4-3 = FerHPO4
+          log_k 15.975
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2805801
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.00 25.0
+Fe+3 + 2 H+ + PO4-3 = FeH2PO4+2
+          log_k 23.8515
+          delta_h 0 kJ
+          -gamma 5.4 0
+                    #                  Id:        2815801
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.50 25.0
+Fe+3 + H+ + PO4-3 = FeHPO4+
+          log_k 22.292
+          delta_h -30.5432 kJ
+          -gamma 5.4 0
+                    #                  Id:        2815800
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.50 25.0
+Mg+2 + PO4-3 = MgPO4-
+          log_k 4.654
+          delta_h 12.9704 kJ
+          -gamma 5.4 0
+                    #                  Id:        4605800
+                    #        log K source:        SCD3.02 (1993 GMa)
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.20 25.0
+Mg+2 + 2 H+ + PO4-3 = MgH2PO4+
+          log_k 21.2561
+          delta_h -4.6861 kJ
+          -gamma 5.4 0
+                    #                  Id:        4605801
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.00 37.0
+Mg+2 + H+ + PO4-3 = MgHPO4
+          log_k 15.175
+          delta_h -3 kJ
+          -gamma 0 0
+                    #                  Id:        4605802
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        NIST46.3
+                    #T and ionic strength:         0.00 25.0
+Ca+2 + H+ + PO4-3 = CaHPO4
+          log_k 15.035
+          delta_h -3 kJ
+          -gamma 0 0
+                    #                  Id:        1505800
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        NIST46.3
+                    #T and ionic strength:         0.00 25.0
+Ca+2 + PO4-3 = CaPO4-
+          log_k 6.46
+          delta_h 12.9704 kJ
+          -gamma 5.4 0
+                    #                  Id:        1505801
+                    #        log K source:        SCD3.02 (1993 GMa)
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.00 25.0
+Ca+2 + 2 H+ + PO4-3 = CaH2PO4+
+          log_k 20.923
+          delta_h -6 kJ
+          -gamma 5.4 0
+                    #                  Id:        1505802
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        NIST46.3
+                    #T and ionic strength:         0.00 25.0
+Sr+2 + H+ + PO4-3 = SrHPO4
+          log_k 14.8728
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        8005800
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.10 25.0
+Sr+2 + 2 H+ + PO4-3 = SrH2PO4+
+          log_k 20.4019
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        8005801
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.10 20.0
+Na+ + H+ + PO4-3 = NaHPO4-
+          log_k 13.445
+          delta_h 0 kJ
+          -gamma 5.4 0
+                    #                  Id:        5005800
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.00 25.0
+K+ + H+ + PO4-3 = KHPO4-
+          log_k 13.255
+          delta_h 0 kJ
+          -gamma 5.4 0
+                    #                  Id:        4105800
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.00 25.0
+H+ + CO3-2 = HCO3-
+          log_k 10.329
+          delta_h -14.6 kJ
+          -gamma 5.4 0
+                    #                  Id:        3301400
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.4
+                    #T and ionic strength:         0.00 25.0
+2 H+ + CO3-2 = H2CO3
+          log_k 16.681
+          delta_h -23.76 kJ
+          -gamma 0 0
+                    #                  Id:        3301401
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.4
+                    #T and ionic strength:         0.00 25.0
+Zn+2 + CO3-2 = ZnCO3
+          log_k 4.76
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        9501401
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.00 25.0
+Zn+2 + H+ + CO3-2 = ZnHCO3+
+          log_k 11.829
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        9501400
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.00 25.0
+Cu+2 + CO3-2 = CuCO3
+          log_k 6.77
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2311400
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.00 25.0
+Cu+2 + H+ + CO3-2 = CuHCO3+
+          log_k 12.129
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2311402
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.00 25.0
+Cu+2 + 2 CO3-2 = Cu(CO3)2-2
+          log_k 10.2
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2311401
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.00 25.0
+Ni+2 + CO3-2 = NiCO3
+          log_k 4.5718
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        5401401
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.70 25.0
+Ni+2 + H+ + CO3-2 = NiHCO3+
+          log_k 12.4199
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        5401400
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.70 25.0
+Co+2 + CO3-2 = CoCO3
+          log_k 4.228
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2001400
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.50 25.0
+Co+2 + H+ + CO3-2 = CoHCO3+
+          log_k 12.2199
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2001401
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.70 25.0
+Fer+2 + H+ + CO3-2 = FerHCO3+
+          log_k 11.429
+          delta_h 0 kJ
+          -gamma 6 0
+                    #                  Id:        2801400
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.00 25.0
+Mn+2 + H+ + CO3-2 = MnHCO3+
+          log_k 11.629
+          delta_h -10.6 kJ
+          -gamma 5 0
+                    #                  Id:        4701400
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.4
+                    #T and ionic strength:         0.00 25.0
+Mg+2 + CO3-2 = MgCO3
+          log_k 2.92
+          delta_h 12 kJ
+          -gamma 0 0
+                    #                  Id:        4601400
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        NIST46.3
+                    #T and ionic strength:         0.00 25.0
+Mg+2 + H+ + CO3-2 = MgHCO3+
+          log_k 11.339
+          delta_h -10.6 kJ
+          -gamma 4 0
+                    #                  Id:        4601401
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        NIST46.3
+                    #T and ionic strength:         0.00 25.0
+Ca+2 + H+ + CO3-2 = CaHCO3+
+          log_k 11.599
+          delta_h 5.4 kJ
+          -gamma 6 0
+                    #                  Id:        1501400
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        NIST46.3
+                    #T and ionic strength:         0.00 25.0
+CO3-2 + Ca+2 = CaCO3
+          log_k 3.2
+          delta_h 16 kJ
+          -gamma 0 0
+                    #                  Id:        1501401
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        NIST46.3
+                    #T and ionic strength:         0.00 25.0
+Sr+2 + CO3-2 = SrCO3
+          log_k 2.81
+          delta_h 20 kJ
+          -gamma 0 0
+                    #                  Id:        8001401
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.4
+                    #T and ionic strength:         0.00 25.0
+Sr+2 + H+ + CO3-2 = SrHCO3+
+          log_k 11.539
+          delta_h 10.4 kJ
+          -gamma 6 0
+                    #                  Id:        8001400
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.4
+                    #T and ionic strength:         0.00 25.0
+Ba+2 + CO3-2 = BaCO3
+          log_k 2.71
+          delta_h 16 kJ
+          -gamma 0 0
+                    #                  Id:        1001401
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.4
+                    #T and ionic strength:         0.00 25.0
+Ba+2 + H+ + CO3-2 = BaHCO3+
+          log_k 11.309
+          delta_h 10.4 kJ
+          -gamma 6 0
+                    #                  Id:        1001400
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.4
+                    #T and ionic strength:         0.00 25.0
+Na+ + CO3-2 = NaCO3-
+          log_k 1.27
+          delta_h -20.35 kJ
+          -gamma 5.4 0
+                    #                  Id:        5001400
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        NIST2.1.1
+                    #T and ionic strength:         0.00 25.0
+Na+ + H+ + CO3-2 = NaHCO3
+          log_k 10.079
+          delta_h -28.3301 kJ
+          -gamma 0 0
+                    #                  Id:        5001401
+                    #        log K source:        NIST46.3
+                    #      Delta H source:        NIST2.1.1
+                    #T and ionic strength:         0.00 25.0
+H3BO3 = H2BO3- + H+
+          log_k -9.236
+          delta_h 13 kJ
+          -gamma 2.5 0
+                    #                  Id:        3300900
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.4
+                    #T and ionic strength:         0.00 25.0
+2 H3BO3 = H5(BO3)2- + H+
+          log_k -9.306
+          delta_h 8.4 kJ
+          -gamma 2.5 0
+                    #                  Id:        3300901
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.4
+                    #T and ionic strength:         0.00 25.0
+3 H3BO3 = H8(BO3)3- + H+
+          log_k -7.306
+          delta_h 29.4 kJ
+          -gamma 2.5 0
+                    #                  Id:        3300902
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.4
+                    #T and ionic strength:         0.00 25.0
+Ag+ + H3BO3 = AgH2BO3 + H+
+          log_k -8.036
+          delta_h 0 kJ
+          -gamma 2.5 0
+                    #                  Id:        200901
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.00 25.0
+Mg+2 + H3BO3 = MgH2BO3+ + H+
+          log_k -7.696
+          delta_h 13 kJ
+          -gamma 2.5 0
+                    #                  Id:        4600901
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.4
+                    #T and ionic strength:         0.00 25.0
+Ca+2 + H3BO3 = CaH2BO3+ + H+
+          log_k -7.476
+          delta_h 17 kJ
+          -gamma 2.5 0
+                    #                  Id:        1500901
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.4
+                    #T and ionic strength:         0.00 25.0
+Sr+2 + H3BO3 = SrH2BO3+ + H+
+          log_k -7.686
+          delta_h 17 kJ
+          -gamma 2.5 0
+                    #                  Id:        8000901
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.4
+                    #T and ionic strength:         0.00 25.0
+Ba+2 + H3BO3 = BaH2BO3+ + H+
+          log_k -7.746
+          delta_h 17 kJ
+          -gamma 2.5 0
+                    #                  Id:        1000901
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.4
+                    #T and ionic strength:         0.00 25.0
+Na+ + H3BO3 = NaH2BO3 + H+
+          log_k -9.036
+          delta_h 0 kJ
+          -gamma 2.5 0
+                    #                  Id:        5000901
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        MTQ3.11
+                    #T and ionic strength:         0.00 25.0
+Benzoate- + H+ = H(Benzoate)
+          log_k 4.202
+          delta_h -0.4602 kJ
+          -gamma 0 0
+                    #                  Id:        3309171
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Benzoate- + Al+3 = Al(Benzoate)+2
+          log_k 2.05
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        309171
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Benzoate- + Al+3 + H2O = AlOH(Benzoate)+ + H+
+          log_k -0.56
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        309172
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Benzoate- + Zn+2 = Zn(Benzoate)+
+          log_k 1.7
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        9509171
+                    #        log K source:        SCD2.62
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:
+Benzoate- + Cu+2 = Cu(Benzoate)+
+          log_k 2.19
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2319171
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Benzoate- + Ag+ = Ag(Benzoate)
+          log_k 0.91
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        209171
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Benzoate- + Ni+2 = Ni(Benzoate)+
+          log_k 1.86
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        5409171
+                    #        log K source:        SCD2.62
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:
+Co+2 + Benzoate- = Co(Benzoate)+
+          log_k 1.0537
+          delta_h 12 kJ
+          -gamma 0 0
+                    #                  Id:        2009171
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.4
+                    #T and ionic strength:         0.50 30.0
+Benzoate- + Mn+2 = Mn(Benzoate)+
+          log_k 2.06
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        4709171
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Benzoate- + Mg+2 = Mg(Benzoate)+
+          log_k 1.26
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        4609171
+                    #        log K source:        SCD2.62
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:
+Benzoate- + Ca+2 = Ca(Benzoate)+
+          log_k 1.55
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        1509171
+                    #        log K source:        SCD2.62
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:
+H+ + Diethylamine = H(Diethylamine)+
+          log_k 10.933
+          delta_h -53.1368 kJ
+          -gamma 0 0
+                    #                  Id:        3309551
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Zn+2 + Diethylamine = Zn(Diethylamine)+2
+          log_k 2.74
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        9509551
+                    #        log K source:        SCD2.62
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:
+Zn+2 + 2 Diethylamine = Zn(Diethylamine)2+2
+          log_k 5.27
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        9509552
+                    #        log K source:        SCD2.62
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:
+Zn+2 + 3 Diethylamine = Zn(Diethylamine)3+2
+          log_k 7.71
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        9509553
+                    #        log K source:        SCD2.62
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:
+Zn+2 + 4 Diethylamine = Zn(Diethylamine)4+2
+          log_k 9.84
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        9509554
+                    #        log K source:        SCD2.62
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:
+Ag+ + Diethylamine = Ag(Diethylamine)+
+          log_k 2.98
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        209551
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ag+ + 2 Diethylamine = Ag(Diethylamine)2+
+          log_k 6.38
+          delta_h -44.7688 kJ
+          -gamma 0 0
+                    #                  Id:        209552
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ni+2 + Diethylamine = Ni(Diethylamine)+2
+          log_k 2.78
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        5409551
+                    #        log K source:        SCD2.62
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:
+Ni+2 + 2 Diethylamine = Ni(Diethylamine)2+2
+          log_k 4.97
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        5409552
+                    #        log K source:        SCD2.62
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:
+Ni+2 + 3 Diethylamine = Ni(Diethylamine)3+2
+          log_k 6.72
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        5409553
+                    #        log K source:        SCD2.62
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:
+Ni+2 + 4 Diethylamine = Ni(Diethylamine)4+2
+          log_k 7.93
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        5409554
+                    #        log K source:        SCD2.62
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:
+Ni+2 + 5 Diethylamine = Ni(Diethylamine)5+2
+          log_k 8.87
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        5409555
+                    #        log K source:        SCD2.62
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:
+H+ + Butylamine = H(Butylamine)+
+          log_k 10.64
+          delta_h -58.2831 kJ
+          -gamma 0 0
+                    #                  Id:        3309561
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ag+ + Butylamine = Ag(Butylamine)+
+          log_k 3.42
+          delta_h -16.736 kJ
+          -gamma 0 0
+                    #                  Id:        209561
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ag+ + 2 Butylamine = Ag(Butylamine)2+
+          log_k 7.47
+          delta_h -52.7184 kJ
+          -gamma 0 0
+                    #                  Id:        209562
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+H+ + Methylamine = H(Methylamine)+
+          log_k 10.64
+          delta_h -55.2288 kJ
+          -gamma 0 0
+                    #                  Id:        3309581
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Cu+2 + Methylamine = Cu(Methylamine)+2
+          log_k 4.11
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2319581
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Cu+2 + 2 Methylamine = Cu(Methylamine)2+2
+          log_k 7.51
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2319582
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Cu+2 + 3 Methylamine = Cu(Methylamine)3+2
+          log_k 10.21
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2319583
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Cu+2 + 4 Methylamine = Cu(Methylamine)4+2
+          log_k 12.08
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2319584
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ag+ + Methylamine = Ag(Methylamine)+
+          log_k 3.07
+          delta_h -12.552 kJ
+          -gamma 0 0
+                    #                  Id:        209581
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ag+ + 2 Methylamine = Ag(Methylamine)2+
+          log_k 6.89
+          delta_h -48.9528 kJ
+          -gamma 0 0
+                    #                  Id:        209582
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ni+2 + Methylamine = Ni(Methylamine)+2
+          log_k 2.23
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        5409581
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+H+ + Dimethylamine = H(Dimethylamine)+
+          log_k 10.774
+          delta_h -50.208 kJ
+          -gamma 0 0
+                    #                  Id:        3309591
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ag+ + 2 Dimethylamine = Ag(Dimethylamine)2+
+          log_k 5.37
+          delta_h -40.5848 kJ
+          -gamma 0 0
+                    #                  Id:        209591
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ni+2 + Dimethylamine = Ni(Dimethylamine)+2
+          log_k 1.47
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        5409591
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+H+ + Ethylenediamine = H(Ethylenediamine)+
+          log_k 9.928
+          delta_h -49.7896 kJ
+          -gamma 0 0
+                    #                  Id:        3309631
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+2 H+ + Ethylenediamine = H2(Ethylenediamine)+2
+          log_k 16.776
+          delta_h -95.3952 kJ
+          -gamma 0 0
+                    #                  Id:        3309632
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Zn+2 + Ethylenediamine = Zn(Ethylenediamine)+2
+          log_k 5.66
+          delta_h -29.288 kJ
+          -gamma 0 0
+                    #                  Id:        9509631
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Zn+2 + 2 Ethylenediamine = Zn(Ethylenediamine)2+2
+          log_k 10.6
+          delta_h -48.116 kJ
+          -gamma 0 0
+                    #                  Id:        9509632
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Zn+2 + 3 Ethylenediamine = Zn(Ethylenediamine)3+2
+          log_k 13.9
+          delta_h -71.5464 kJ
+          -gamma 0 0
+                    #                  Id:        9509633
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Cu+2 + Ethylenediamine = Cu(Ethylenediamine)+2
+          log_k 10.5
+          delta_h -52.7184 kJ
+          -gamma 0 0
+                    #                  Id:        2319631
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Cu+2 + 2 Ethylenediamine = Cu(Ethylenediamine)2+2
+          log_k 19.6
+          delta_h -105.437 kJ
+          -gamma 0 0
+                    #                  Id:        2319632
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ag+ + Ethylenediamine = Ag(Ethylenediamine)+
+          log_k 4.6
+          delta_h -48.9528 kJ
+          -gamma 0 0
+                    #                  Id:        209631
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ag+ + 2 Ethylenediamine = Ag(Ethylenediamine)2+
+          log_k 7.5
+          delta_h -52.3 kJ
+          -gamma 0 0
+                    #                  Id:        209632
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ag+ + Ethylenediamine + H+ = AgH(Ethylenediamine)+2
+          log_k 11.99
+          delta_h -75.312 kJ
+          -gamma 0 0
+                    #                  Id:        209633
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+2 Ag+ + Ethylenediamine = Ag2(Ethylenediamine)+2
+          log_k 6.5
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        209634
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+2 Ag+ + 2 Ethylenediamine = Ag2(Ethylenediamine)2+2
+          log_k 12.7
+          delta_h -97.0688 kJ
+          -gamma 0 0
+                    #                  Id:        209635
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ag+ + 2 Ethylenediamine + 2 H+ = Ag(HEthylenediamine)2+3
+          log_k 24
+          delta_h -150.206 kJ
+          -gamma 0 0
+                    #                  Id:        209636
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ag+ + 2 Ethylenediamine + H+ = AgH(Ethylenediamine)2+2
+          log_k 8.4
+          delta_h -47.6976 kJ
+          -gamma 0 0
+                    #                  Id:        209637
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ni+2 + Ethylenediamine = Ni(Ethylenediamine)+2
+          log_k 7.32
+          delta_h -37.656 kJ
+          -gamma 0 0
+                    #                  Id:        5409631
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ni+2 + 2 Ethylenediamine = Ni(Ethylenediamine)2+2
+          log_k 13.5
+          delta_h -76.5672 kJ
+          -gamma 0 0
+                    #                  Id:        5409632
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ni+2 + 3 Ethylenediamine = Ni(Ethylenediamine)3+2
+          log_k 17.6
+          delta_h -117.152 kJ
+          -gamma 0 0
+                    #                  Id:        5409633
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Co+2 + Ethylenediamine = Co(Ethylenediamine)+2
+          log_k 5.5
+          delta_h -28 kJ
+          -gamma 0 0
+                    #                  Id:        2009631
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.4
+                    #T and ionic strength:         0.10 25.0
+Co+2 + 2 Ethylenediamine = Co(Ethylenediamine)2+2
+          log_k 10.1
+          delta_h -58.5 kJ
+          -gamma 0 0
+                    #                  Id:        2009632
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.4
+                    #T and ionic strength:         0.10 25.0
+Co+2 + 3 Ethylenediamine = Co(Ethylenediamine)3+2
+          log_k 13.2
+          delta_h -92.8 kJ
+          -gamma 0 0
+                    #                  Id:        2009633
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.4
+                    #T and ionic strength:         0.10 25.0
+Fer+2 + Ethylenediamine = Fer(Ethylenediamine)+2
+          log_k 4.26
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2809631
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Fer+2 + 2 Ethylenediamine = Fer(Ethylenediamine)2+2
+          log_k 7.73
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2809632
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Fer+2 + 3 Ethylenediamine = Fer(Ethylenediamine)3+2
+          log_k 10.17
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2809633
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Mn+2 + Ethylenediamine = Mn(Ethylenediamine)+2
+          log_k 2.74
+          delta_h -11.7152 kJ
+          -gamma 0 0
+                    #                  Id:        4709631
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Mn+2 + 2 Ethylenediamine = Mn(Ethylenediamine)2+2
+          log_k 4.8
+          delta_h -25.104 kJ
+          -gamma 0 0
+                    #                  Id:        4709632
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Mg+2 + Ethylenediamine = Mg(Ethylenediamine)+2
+          log_k 0.37
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        4609631
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ca+2 + Ethylenediamine = Ca(Ethylenediamine)+2
+          log_k 0.11
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        1509631
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+H+ + Propylamine = H(Propylamine)+
+          log_k 10.566
+          delta_h -57.53 kJ
+          -gamma 0 0
+                    #                  Id:        3309641
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Zn+2 + Propylamine = Zn(Propylamine)+2
+          log_k 2.42
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        9509641
+                    #        log K source:        SCD2.62
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:
+Zn+2 + 2 Propylamine = Zn(Propylamine)2+2
+          log_k 4.85
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        9509642
+                    #        log K source:        SCD2.62
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:
+Zn+2 + 3 Propylamine = Zn(Propylamine)3+2
+          log_k 7.38
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        9509643
+                    #        log K source:        SCD2.62
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:
+Zn+2 + 4 Propylamine = Zn(Propylamine)4+2
+          log_k 9.49
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        9509644
+                    #        log K source:        SCD2.62
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:
+Ag+ + Propylamine = Ag(Propylamine)+
+          log_k 3.45
+          delta_h -12.552 kJ
+          -gamma 0 0
+                    #                  Id:        209641
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ag+ + 2 Propylamine = Ag(Propylamine)2+
+          log_k 7.44
+          delta_h -53.1368 kJ
+          -gamma 0 0
+                    #                  Id:        209642
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ni+2 + Propylamine = Ni(Propylamine)+2
+          log_k 2.81
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        5409641
+                    #        log K source:        SCD2.62
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:
+Ni+2 + 2 Propylamine = Ni(Propylamine)2+2
+          log_k 5.02
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        5409642
+                    #        log K source:        SCD2.62
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:
+Ni+2 + 3 Propylamine = Ni(Propylamine)3+2
+          log_k 6.79
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        5409643
+                    #        log K source:        SCD2.62
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:
+Ni+2 + 4 Propylamine = Ni(Propylamine)4+2
+          log_k 8.31
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        5409644
+                    #        log K source:        SCD2.62
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:
+H+ + Isopropylamine = H(Isopropylamine)+
+          log_k 10.67
+          delta_h -58.3668 kJ
+          -gamma 0 0
+                    #                  Id:        3309651
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Zn+2 + Isopropylamine = Zn(Isopropylamine)+2
+          log_k 2.37
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        9509651
+                    #        log K source:        SCD2.62
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:
+Zn+2 + 2 Isopropylamine = Zn(Isopropylamine)2+2
+          log_k 4.67
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        9509652
+                    #        log K source:        SCD2.62
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:
+Zn+2 + 3 Isopropylamine = Zn(Isopropylamine)3+2
+          log_k 7.14
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        9509653
+                    #        log K source:        SCD2.62
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:
+Zn+2 + 4 Isopropylamine = Zn(Isopropylamine)4+2
+          log_k 9.44
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        9509654
+                    #        log K source:        SCD2.62
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:
+Ag+ + Isopropylamine = Ag(Isopropylamine)+
+          log_k 3.67
+          delta_h -23.8488 kJ
+          -gamma 0 0
+                    #                  Id:        209651
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ag+ + 2 Isopropylamine = Ag(Isopropylamine)2+
+          log_k 7.77
+          delta_h -59.8312 kJ
+          -gamma 0 0
+                    #                  Id:        209652
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ni+2 + Isopropylamine = Ni(Isopropylamine)+2
+          log_k 2.71
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        5409651
+                    #        log K source:        SCD2.62
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:
+Ni+2 + 2 Isopropylamine = Ni(Isopropylamine)2+2
+          log_k 4.86
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        5409652
+                    #        log K source:        SCD2.62
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:
+Ni+2 + 3 Isopropylamine = Ni(Isopropylamine)3+2
+          log_k 6.57
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        5409653
+                    #        log K source:        SCD2.62
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:
+Ni+2 + 4 Isopropylamine = Ni(Isopropylamine)4+2
+          log_k 7.83
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        5409654
+                    #        log K source:        SCD2.62
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:
+Ni+2 + 5 Isopropylamine = Ni(Isopropylamine)5+2
+          log_k 8.43
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        5409655
+                    #        log K source:        SCD2.62
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:
+H+ + Trimethylamine = H(Trimethylamine)+
+          log_k 9.8
+          delta_h -36.8192 kJ
+          -gamma 0 0
+                    #                  Id:        3309661
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ag+ + Trimethylamine = Ag(Trimethylamine)+
+          log_k 1.701
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        209661
+                    #        log K source:        SCD2.62
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:
+H+ + Citrate-3 = H(Citrate)-2
+          log_k 6.396
+          delta_h 3.3472 kJ
+          -gamma 0 0
+                    #                  Id:        3309671
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+2 H+ + Citrate-3 = H2(Citrate)-
+          log_k 11.157
+          delta_h 1.297 kJ
+          -gamma 0 0
+                    #                  Id:        3309672
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+3 H+ + Citrate-3 = H3(Citrate)
+          log_k 14.285
+          delta_h -2.7614 kJ
+          -gamma 0 0
+                    #                  Id:        3309673
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Al+3 + Citrate-3 = Al(Citrate)
+          log_k 9.97
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        309671
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Al+3 + 2 Citrate-3 = Al(Citrate)2-3
+          log_k 14.8
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        309672
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Al+3 + Citrate-3 + H+ = AlH(Citrate)+
+          log_k 12.85
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        309673
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Zn+2 + Citrate-3 = Zn(Citrate)-
+          log_k 6.21
+          delta_h 8.368 kJ
+          -gamma 0 0
+                    #                  Id:        9509671
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Zn+2 + 2 Citrate-3 = Zn(Citrate)2-4
+          log_k 7.4
+          delta_h 25.104 kJ
+          -gamma 0 0
+                    #                  Id:        9509672
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Zn+2 + Citrate-3 + H+ = ZnH(Citrate)
+          log_k 10.2
+          delta_h 3.3472 kJ
+          -gamma 0 0
+                    #                  Id:        9509673
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Zn+2 + Citrate-3 + 2 H+ = ZnH2(Citrate)+
+          log_k 12.84
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        9509674
+                    #        log K source:        SCD2.62
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:
+Cu+2 + Citrate-3 = Cu(Citrate)-
+          log_k 7.57
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2319671
+                    #        log K source:        SCD2.62
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:
+Cu+2 + 2 Citrate-3 = Cu(Citrate)2-4
+          log_k 8.9
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2319672
+                    #        log K source:        SCD2.62
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:
+Cu+2 + Citrate-3 + H+ = CuH(Citrate)
+          log_k 10.87
+          delta_h 11.7152 kJ
+          -gamma 0 0
+                    #                  Id:        2319673
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Cu+2 + Citrate-3 + 2 H+ = CuH2(Citrate)+
+          log_k 13.23
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2319674
+                    #        log K source:        SCD2.62
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:
+2 Cu+2 + 2 Citrate-3 = Cu2(Citrate)2-2
+          log_k 16.9
+          delta_h 41.84 kJ
+          -gamma 0 0
+                    #                  Id:        2319675
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ni+2 + Citrate-3 = Ni(Citrate)-
+          log_k 6.59
+          delta_h 16.736 kJ
+          -gamma 0 0
+                    #                  Id:        5409671
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ni+2 + Citrate-3 + H+ = NiH(Citrate)
+          log_k 10.5
+          delta_h 15.8992 kJ
+          -gamma 0 0
+                    #                  Id:        5409672
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ni+2 + Citrate-3 + 2 H+ = NiH2(Citrate)+
+          log_k 13.3
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        5409673
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ni+2 + 2 Citrate-3 = Ni(Citrate)2-4
+          log_k 8.77
+          delta_h 12.552 kJ
+          -gamma 0 0
+                    #                  Id:        5409674
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ni+2 + 2 Citrate-3 + H+ = NiH(Citrate)2-3
+          log_k 14.9
+          delta_h 32.6352 kJ
+          -gamma 0 0
+                    #                  Id:        5409675
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Co+2 + Citrate-3 = Co(Citrate)-
+          log_k 6.1867
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2009671
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:         0.10 25.0
+Co+2 + H+ + Citrate-3 = CoHCitrate
+          log_k 10.4438
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2009672
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:         0.10 25.0
+Co+2 + 2 H+ + Citrate-3 = CoH2Citrate+
+          log_k 12.7859
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2009673
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:         0.10 20.0
+Fer+2 + Citrate-3 = Fer(Citrate)-
+          log_k 6.1
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2809671
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Fer+2 + Citrate-3 + H+ = FerH(Citrate)
+          log_k 10.2
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2809672
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Fe+3 + Citrate-3 = Fe(Citrate)
+          log_k 13.1
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2819671
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Fe+3 + Citrate-3 + H+ = FeH(Citrate)+
+          log_k 14.4
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2819672
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Mn+2 + Citrate-3 = Mn(Citrate)-
+          log_k 4.28
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        4709671
+                    #        log K source:        SCD2.62
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:
+Mn+2 + Citrate-3 + H+ = MnH(Citrate)
+          log_k 9.6
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        4709672
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ca+2 + Citrate-3 = Ca(Citrate)-
+          log_k 4.87
+          delta_h -8.368 kJ
+          -gamma 0 0
+                    #                  Id:        1509671
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ca+2 + Citrate-3 + H+ = CaH(Citrate)
+          log_k 9.26
+          delta_h -0.8368 kJ
+          -gamma 0 0
+                    #                  Id:        1509672
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ca+2 + Citrate-3 + 2 H+ = CaH2(Citrate)+
+          log_k 12.257
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        1509673
+                    #        log K source:        SCD2.62
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:
+Mg+2 + Citrate-3 = Mg(Citrate)-
+          log_k 4.89
+          delta_h 8.368 kJ
+          -gamma 0 0
+                    #                  Id:        4609671
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Mg+2 + Citrate-3 + H+ = MgH(Citrate)
+          log_k 8.91
+          delta_h 3.3472 kJ
+          -gamma 0 0
+                    #                  Id:        4609672
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Mg+2 + Citrate-3 + 2 H+ = MgH2(Citrate)+
+          log_k 12.2
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        4609673
+                    #        log K source:        SCD2.62
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:
+Sr+2 + Citrate-3 = Sr(Citrate)-
+          log_k 4.3367
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        8009671
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:         0.10 25.0
+Sr+2 + H+ + Citrate-3 = SrH(Citrate)
+          log_k 8.9738
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        8009672
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:         0.10 25.0
+Sr+2 + 2 H+ + Citrate-3 = SrH2(Citrate)+
+          log_k 12.4859
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        8009673
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:         0.10 25.0
+Ba+2 + Citrate-3 = Ba(Citrate)-
+          log_k 4.1
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        1009671
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ba+2 + Citrate-3 + H+ = BaH(Citrate)
+          log_k 8.74
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        1009672
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ba+2 + Citrate-3 + 2 H+ = BaH2(Citrate)+
+          log_k 12.3
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        1009673
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Na+ + Citrate-3 = Na(Citrate)-2
+          log_k 1.03
+          delta_h -2.8033 kJ
+          -gamma 0 0
+                    #                  Id:        5009671
+                    #        log K source:        SCD2.62
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:
+2 Na+ + Citrate-3 = Na2(Citrate)-
+          log_k 1.5
+          delta_h -5.1045 kJ
+          -gamma 0 0
+                    #                  Id:        5009672
+                    #        log K source:        SCD2.62
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:
+Na+ + Citrate-3 + H+ = NaH(Citrate)-
+          log_k 6.45
+          delta_h -3.5982 kJ
+          -gamma 0 0
+                    #                  Id:        5009673
+                    #        log K source:        SCD2.62
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:
+K+ + Citrate-3 = K(Citrate)-2
+          log_k 1.1
+          delta_h 5.4392 kJ
+          -gamma 0 0
+                    #                  Id:        4109671
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+H+ + Edta-4 = H(Edta)-3
+          log_k 10.948
+          delta_h -23.4304 kJ
+          -gamma 0 0
+                    #                  Id:        3309691
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+2 H+ + Edta-4 = H2(Edta)-2
+          log_k 17.221
+          delta_h -41.0032 kJ
+          -gamma 0 0
+                    #                  Id:        3309692
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+3 H+ + Edta-4 = H3(Edta)-
+          log_k 20.34
+          delta_h -35.564 kJ
+          -gamma 0 0
+                    #                  Id:        3309693
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+4 H+ + Edta-4 = H4(Edta)
+          log_k 22.5
+          delta_h -34.3088 kJ
+          -gamma 0 0
+                    #                  Id:        3309694
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+5 H+ + Edta-4 = H5(Edta)+
+          log_k 24
+          delta_h -32.2168 kJ
+          -gamma 0 0
+                    #                  Id:        3309695
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Al+3 + Edta-4 = Al(Edta)-
+          log_k 19.1
+          delta_h 52.7184 kJ
+          -gamma 0 0
+                    #                  Id:        309690
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Al+3 + Edta-4 + H+ = AlH(Edta)
+          log_k 21.8
+          delta_h 36.4008 kJ
+          -gamma 0 0
+                    #                  Id:        309691
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Al+3 + Edta-4 + H2O = AlOH(Edta)-2 + H+
+          log_k 12.8
+          delta_h 73.6384 kJ
+          -gamma 0 0
+                    #                  Id:        309692
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Zn+2 + Edta-4 = Zn(Edta)-2
+          log_k 18
+          delta_h -19.2464 kJ
+          -gamma 0 0
+                    #                  Id:        9509691
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Zn+2 + Edta-4 + H+ = ZnH(Edta)-
+          log_k 21.4
+          delta_h -28.4512 kJ
+          -gamma 0 0
+                    #                  Id:        9509692
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Zn+2 + Edta-4 + H2O = ZnOH(Edta)-3 + H+
+          log_k 5.8
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        9509693
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Cu+2 + Edta-4 = Cu(Edta)-2
+          log_k 20.5
+          delta_h -34.7272 kJ
+          -gamma 0 0
+                    #                  Id:        2319691
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Cu+2 + Edta-4 + H+ = CuH(Edta)-
+          log_k 24
+          delta_h -43.0952 kJ
+          -gamma 0 0
+                    #                  Id:        2319692
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Cu+2 + Edta-4 + 2 H+ = CuH2(Edta)
+          log_k 26.2
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2319693
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Cu+2 + Edta-4 + H2O = CuOH(Edta)-3 + H+
+          log_k 8.5
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2319694
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ag+ + Edta-4 = Ag(Edta)-3
+          log_k 8.08
+          delta_h -31.38 kJ
+          -gamma 0 0
+                    #                  Id:        209691
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ag+ + Edta-4 + H+ = AgH(Edta)-2
+          log_k 15.21
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        209693
+                    #        log K source:        SCD2.62
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:
+Ni+2 + Edta-4 = Ni(Edta)-2
+          log_k 20.1
+          delta_h -30.9616 kJ
+          -gamma 0 0
+                    #                  Id:        5409691
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ni+2 + Edta-4 + H+ = NiH(Edta)-
+          log_k 23.6
+          delta_h -38.4928 kJ
+          -gamma 0 0
+                    #                  Id:        5409692
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ni+2 + Edta-4 + H2O = NiOH(Edta)-3 + H+
+          log_k 7.6
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        5409693
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Co+2 + Edta-4 = Co(Edta)-2
+          log_k 18.1657
+          delta_h -15 kJ
+          -gamma 0 0
+                    #                  Id:        2009691
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.4
+                    #T and ionic strength:         0.10 25.0
+Co+2 + Edta-4 + H+ = CoH(Edta)-
+          log_k 21.5946
+          delta_h -22.9 kJ
+          -gamma 0 0
+                    #                  Id:        2009692
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.4
+                    #T and ionic strength:         0.10 25.0
+Co+2 + Edta-4 + 2 H+ = CoH2(Edta)
+          log_k 23.4986
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2009693
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:         1.00 25.0
+Fer+2 + Edta-4 = Fer(Edta)-2
+          log_k 16
+          delta_h -16.736 kJ
+          -gamma 0 0
+                    #                  Id:        2809690
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Fer+2 + Edta-4 + H+ = FerH(Edta)-
+          log_k 19.06
+          delta_h -27.6144 kJ
+          -gamma 0 0
+                    #                  Id:        2809691
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Fer+2 + Edta-4 + H2O = FerOH(Edta)-3 + H+
+          log_k 6.5
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2809692
+                    #        log K source:        SCD2.62
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:
+Fer+2 + Edta-4 + 2 H2O = Fer(OH)2(Edta)-4 + 2 H+
+          log_k -4
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2809693
+                    #        log K source:        SCD2.62
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:
+Fe+3 + Edta-4 = Fe(Edta)-
+          log_k 27.7
+          delta_h -11.2968 kJ
+          -gamma 0 0
+                    #                  Id:        2819690
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Fe+3 + Edta-4 + H+ = FeH(Edta)
+          log_k 29.2
+          delta_h -11.7152 kJ
+          -gamma 0 0
+                    #                  Id:        2819691
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Fe+3 + Edta-4 + H2O = FeOH(Edta)-2 + H+
+          log_k 19.9
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2819692
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Fe+3 + Edta-4 + 2 H2O = Fe(OH)2(Edta)-3 + 2 H+
+          log_k 9.85
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2819693
+                    #        log K source:        SCD2.62
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:
+Mn+2 + Edta-4 = Mn(Edta)-2
+          log_k 15.6
+          delta_h -19.2464 kJ
+          -gamma 0 0
+                    #                  Id:        4709691
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Mn+2 + Edta-4 + H+ = MnH(Edta)-
+          log_k 19.1
+          delta_h -24.2672 kJ
+          -gamma 0 0
+                    #                  Id:        4709692
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Mg+2 + Edta-4 = Mg(Edta)-2
+          log_k 10.57
+          delta_h 13.8072 kJ
+          -gamma 0 0
+                    #                  Id:        4609690
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Mg+2 + Edta-4 + H+ = MgH(Edta)-
+          log_k 14.97
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        4609691
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ca+2 + Edta-4 = Ca(Edta)-2
+          log_k 12.42
+          delta_h -25.5224 kJ
+          -gamma 0 0
+                    #                  Id:        1509690
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ca+2 + Edta-4 + H+ = CaH(Edta)-
+          log_k 15.9
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        1509691
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Sr+2 + Edta-4 = Sr(Edta)-2
+          log_k 10.4357
+          delta_h -17 kJ
+          -gamma 0 0
+                    #                  Id:        8009691
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.4
+                    #T and ionic strength:         0.10 25.0
+Sr+2 + Edta-4 + H+ = SrH(Edta)-
+          log_k 14.7946
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        8009692
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:         0.10 20.0
+Ba+2 + Edta-4 = Ba(Edta)-2
+          log_k 7.72
+          delta_h -20.5016 kJ
+          -gamma 0 0
+                    #                  Id:        1009691
+                    #        log K source:        SCD2.62
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:
+Na+ + Edta-4 = Na(Edta)-3
+          log_k 2.7
+          delta_h -5.8576 kJ
+          -gamma 0 0
+                    #                  Id:        5009690
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+K+ + Edta-4 = K(Edta)-3
+          log_k 1.7
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        4109690
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+H+ + Propionate- = H(Propionate)
+          log_k 4.874
+          delta_h 0.66 kJ
+          -gamma 0 0
+                    #                  Id:        3309711
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.4
+                    #T and ionic strength:         0.00 25.0
+Zn+2 + Propionate- = Zn(Propionate)+
+          log_k 1.4389
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        9509711
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:         0.10 25.0
+Zn+2 + 2 Propionate- = Zn(Propionate)2
+          log_k 1.842
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        9509712
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:         1.00 25.0
+Cu+2 + Propionate- = Cu(Propionate)+
+          log_k 2.22
+          delta_h 4.1 kJ
+          -gamma 0 0
+                    #                  Id:        2319711
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.4
+                    #T and ionic strength:         0.00 25.0
+Cu+2 + 2 Propionate- = Cu(Propionate)2
+          log_k 3.5
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2319712
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:         0.00 25.0
+Ni+2 + Propionate- = Ni(Propionate)+
+          log_k 0.908
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        5409711
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:         1.00 25.0
+Co+2 + Propionate- = Co(Propionate)+
+          log_k 0.671
+          delta_h 4.6 kJ
+          -gamma 0 0
+                    #                  Id:        2009711
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.4
+                    #T and ionic strength:         2.00 25.0
+Co+2 + 2 Propionate- = Co(Propionate)2
+          log_k 0.5565
+          delta_h 16 kJ
+          -gamma 0 0
+                    #                  Id:        2009712
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.4
+                    #T and ionic strength:         2.00 25.0
+Fe+3 + Propionate- = Fe(Propionate)+2
+          log_k 4.012
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2819711
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:         1.00 20.0
+Mg+2 + Propionate- = Mg(Propionate)+
+          log_k 0.9689
+          delta_h 4.2677 kJ
+          -gamma 0 0
+                    #                  Id:        4609710
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:         0.10 25.0
+Ca+2 + Propionate- = Ca(Propionate)+
+          log_k 0.9289
+          delta_h 3.3472 kJ
+          -gamma 0 0
+                    #                  Id:        1509710
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:         0.10 25.0
+Sr+2 + Propionate- = Sr(Propionate)+
+          log_k 0.8589
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        8009711
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:         0.10 25.0
+Ba+2 + Propionate- = Ba(Propionate)+
+          log_k 0.7689
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        1009711
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:         0.10 25.0
+Ba+2 + 2 Propionate- = Ba(Propionate)2
+          log_k 0.9834
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        1009712
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:         0.10 25.0
+H+ + Butyrate- = H(Butyrate)
+          log_k 4.819
+          delta_h 2.8 kJ
+          -gamma 0 0
+                    #                  Id:        3309721
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.4
+                    #T and ionic strength:         0.00 25.0
+Zn+2 + Butyrate- = Zn(Butyrate)+
+          log_k 1.4289
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        9509721
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:         0.10 25.0
+Cu+2 + Butyrate- = Cu(Butyrate)+
+          log_k 2.14
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2319721
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:         0.00 25.0
+Ni+2 + Butyrate- = Ni(Butyrate)+
+          log_k 0.691
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        5409721
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:         2.00 25.0
+Co+2 + Butyrate- = Co(Butyrate)+
+          log_k 0.591
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2009721
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:         2.00 25.0
+Co+2 + 2 Butyrate- = Co(Butyrate)2
+          log_k 0.7765
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2009722
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:         2.00 25.0
+Mg+2 + Butyrate- = Mg(Butyrate)+
+          log_k 0.9589
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        4609720
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:         0.10 25.0
+Ca+2 + Butyrate- = Ca(Butyrate)+
+          log_k 0.9389
+          delta_h 3.3472 kJ
+          -gamma 0 0
+                    #                  Id:        1509720
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:         0.10 25.0
+Sr+2 + Butyrate- = Sr(Butyrate)+
+          log_k 0.7889
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        8009721
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:         0.10 25.0
+Ba+2 + Butyrate- = Ba(Butyrate)+
+          log_k 0.7389
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        1009721
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:         0.10 25.0
+Ba+2 + 2 Butyrate- = Ba(Butyrate)2
+          log_k 0.88
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        1009722
+                    #        log K source:        SCD2.62
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:
+H+ + Isobutyrate- = H(Isobutyrate)
+          log_k 4.849
+          delta_h 3.2217 kJ
+          -gamma 0 0
+                    #                  Id:        3309731
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Zn+2 + Isobutyrate- = Zn(Isobutyrate)+
+          log_k 1.44
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        9509731
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Cu+2 + Isobutyrate- = Cu(Isobutyrate)+
+          log_k 2.17
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2319731
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Cu+2 + 2 Isobutyrate- = Cu(Isobutyrate)2
+          log_k 3.3
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2319732
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Fe+3 + Isobutyrate- = Fe(Isobutyrate)+2
+          log_k 4.2
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2819731
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ca+2 + Isobutyrate- = Ca(Isobutyrate)+
+          log_k 0.51
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        1509731
+                    #        log K source:        SCD2.62
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:
+H+ + Formate- = H(Formate)
+          log_k 3.745
+          delta_h 0.1674 kJ
+          -gamma 0 0
+                    #                  Id:        3309831
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Zn+2 + Formate- = Zn(Formate)+
+          log_k 1.44
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        9509831
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Cu+2 + Formate- = Cu(Formate)+
+          log_k 2
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2319831
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ni+2 + Formate- = Ni(Formate)+
+          log_k 1.22
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        5409831
+                    #        log K source:        SCD2.62
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:
+Co+2 + Formate- = Co(Formate)+
+          log_k 1.209
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2009831
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:         0.50 30.0
+Co+2 + 2 Formate- = Co(Formate)2
+          log_k 1.1365
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2009832
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:         2.00 25.0
+Mg+2 + Formate- = Mg(Formate)+
+          log_k 1.43
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        4609831
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ca+2 + Formate- = Ca(Formate)+
+          log_k 1.43
+          delta_h 4.184 kJ
+          -gamma 0 0
+                    #                  Id:        1509831
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Sr+2 + Formate- = Sr(Formate)+
+          log_k 1.39
+          delta_h 4 kJ
+          -gamma 0 0
+                    #                  Id:        8009831
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.4
+                    #T and ionic strength:         0.00 25.0
+Ba+2 + Formate- = Ba(Formate)+
+          log_k 1.38
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        1009831
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+H+ + Isovalerate- = H(Isovalerate)
+          log_k 4.781
+          delta_h 4.5606 kJ
+          -gamma 0 0
+                    #                  Id:        3309841
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Zn+2 + Isovalerate- = Zn(Isovalerate)+
+          log_k 1.39
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        9509841
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Cu+2 + Isovalerate- = Cu(Isovalerate)+
+          log_k 2.08
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2319841
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ca+2 + Isovalerate- = Ca(Isovalerate)+
+          log_k 0.2
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        1509841
+                    #        log K source:        SCD2.62
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:
+H+ + Valerate- = H(Valerate)
+          log_k 4.843
+          delta_h 2.887 kJ
+          -gamma 0 0
+                    #                  Id:        3309851
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Cu+2 + Valerate- = Cu(Valerate)+
+          log_k 2.12
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2319851
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ca+2 + Valerate- = Ca(Valerate)+
+          log_k 0.3
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        1509851
+                    #        log K source:        SCD2.62
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:
+Ba+2 + Valerate- = Ba(Valerate)+
+          log_k -0.2
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        1009851
+                    #        log K source:        SCD2.62
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:
+H+ + Acetate- = H(Acetate)
+          log_k 4.757
+          delta_h 0.41 kJ
+          -gamma 0 0
+                    #                  Id:        3309921
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.4
+                    #T and ionic strength:         0.00 25.0
+Zn+2 + Acetate- = Zn(Acetate)+
+          log_k 1.58
+          delta_h 8.3 kJ
+          -gamma 0 0
+                    #                  Id:        9509921
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.4
+                    #T and ionic strength:         0.00 25.0
+Zn+2 + 2 Acetate- = Zn(Acetate)2
+          log_k 2.6434
+          delta_h 22 kJ
+          -gamma 0 0
+                    #                  Id:        9509922
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.4
+                    #T and ionic strength:         0.10 25.0
+Cu+2 + Acetate- = Cu(Acetate)+
+          log_k 2.21
+          delta_h 7.1 kJ
+          -gamma 0 0
+                    #                  Id:        2319921
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.4
+                    #T and ionic strength:         0.00 25.0
+Cu+2 + 2 Acetate- = Cu(Acetate)2
+          log_k 3.4
+          delta_h 12 kJ
+          -gamma 0 0
+                    #                  Id:        2319922
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.4
+                    #T and ionic strength:         0.00 25.0
+Cu+2 + 3 Acetate- = Cu(Acetate)3-
+          log_k 3.9434
+          delta_h 6.2 kJ
+          -gamma 0 0
+                    #                  Id:        2319923
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.4
+                    #T and ionic strength:         0.10 25.0
+Ag+ + Acetate- = Ag(Acetate)
+          log_k 0.73
+          delta_h 3 kJ
+          -gamma 0 0
+                    #                  Id:        209921
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.4
+                    #T and ionic strength:         0.00 25.0
+Ag+ + 2 Acetate- = Ag(Acetate)2-
+          log_k 0.64
+          delta_h 3 kJ
+          -gamma 0 0
+                    #                  Id:        209922
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.4
+                    #T and ionic strength:         0.00 25.0
+Ni+2 + Acetate- = Ni(Acetate)+
+          log_k 1.37
+          delta_h 8.7 kJ
+          -gamma 0 0
+                    #                  Id:        5409921
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.4
+                    #T and ionic strength:         0.00 25.0
+Ni+2 + 2 Acetate- = Ni(Acetate)2
+          log_k 2.1
+          delta_h 10 kJ
+          -gamma 0 0
+                    #                  Id:        5409922
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.4
+                    #T and ionic strength:         0.00 25.0
+Co+2 + Acetate- = Co(Acetate)+
+          log_k 1.38
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2009921
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:         0.00 25.0
+Co+2 + 2 Acetate- = Co(Acetate)2
+          log_k 0.7565
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2009922
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:         2.00 25.0
+Fer+2 + Acetate- = Fer(Acetate)+
+          log_k 1.4
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2809920
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:         0.00 25.0
+Fe+3 + Acetate- = Fe(Acetate)+2
+          log_k 4.0234
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2819920
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:         0.10 20.0
+Fe+3 + 2 Acetate- = Fe(Acetate)2+
+          log_k 7.5723
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2819921
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:         0.10 20.0
+Fe+3 + 3 Acetate- = Fe(Acetate)3
+          log_k 9.5867
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2819922
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:         0.10 20.0
+Mn+2 + Acetate- = Mn(Acetate)+
+          log_k 1.4
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        4709920
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:         0.00 25.0
+Mg+2 + Acetate- = Mg(Acetate)+
+          log_k 1.27
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        4609920
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:         0.00 25.0
+Ca+2 + Acetate- = Ca(Acetate)+
+          log_k 1.18
+          delta_h 4 kJ
+          -gamma 0 0
+                    #                  Id:        1509920
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.4
+                    #T and ionic strength:         0.00 25.0
+Sr+2 + Acetate- = Sr(Acetate)+
+          log_k 1.14
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        8009921
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:         0.00 25.0
+Ba+2 + Acetate- = Ba(Acetate)+
+          log_k 1.07
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        1009921
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:         0.00 25.0
+Na+ + Acetate- = Na(Acetate)
+          log_k -0.18
+          delta_h 12 kJ
+          -gamma 0 0
+                    #                  Id:        5009920
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.4
+                    #T and ionic strength:         0.00 25.0
+K+ + Acetate- = K(Acetate)
+          log_k -0.1955
+          delta_h 4.184 kJ
+          -gamma 0 0
+                    #                  Id:        4109921
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:         0.10 25.0
+H+ + Tartarate-2 = H(Tartarate)-
+          log_k 4.366
+          delta_h -0.7531 kJ
+          -gamma 0 0
+                    #                  Id:        3309931
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+2 H+ + Tartarate-2 = H2(Tartarate)
+          log_k 7.402
+          delta_h -3.6819 kJ
+          -gamma 0 0
+                    #                  Id:        3309932
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Al+3 + 2 Tartarate-2 = Al(Tartarate)2-
+          log_k 9.37
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        309931
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Zn+2 + Tartarate-2 = Zn(Tartarate)
+          log_k 3.43
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        9509931
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Zn+2 + 2 Tartarate-2 = Zn(Tartarate)2-2
+          log_k 5.5
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        9509932
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Zn+2 + Tartarate-2 + H+ = ZnH(Tartarate)+
+          log_k 5.9
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        9509933
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Cu+2 + Tartarate-2 = Cu(Tartarate)
+          log_k 3.97
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2319931
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Cu+2 + Tartarate-2 + H+ = CuH(Tartarate)+
+          log_k 6.7
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2319932
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ni+2 + Tartarate-2 = Ni(Tartarate)
+          log_k 3.46
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        5409931
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ni+2 + Tartarate-2 + H+ = NiH(Tartarate)+
+          log_k 5.89
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        5409932
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Co+2 + Tartarate-2 = Co(Tartarate)
+          log_k 3.05
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2009931
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:         0.00 25.0
+Co+2 + 2 Tartarate-2 = Co(Tartarate)2-2
+          log_k 4
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2009932
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:         0.00 25.0
+Co+2 + H+ + Tartarate-2 = CoH(Tartarate)+
+          log_k 5.754
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2009933
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:         1.00 20.0
+Fer+2 + Tartarate-2 = Fer(Tartarate)
+          log_k 3.1
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2809931
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Fe+3 + Tartarate-2 = Fe(Tartarate)+
+          log_k 7.78
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2819931
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Mn+2 + Tartarate-2 = Mn(Tartarate)
+          log_k 3.38
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        4709931
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Mn+2 + Tartarate-2 + H+ = MnH(Tartarate)+
+          log_k 6
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        4709932
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Mg+2 + Tartarate-2 = Mg(Tartarate)
+          log_k 2.3
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        4609931
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Mg+2 + Tartarate-2 + H+ = MgH(Tartarate)+
+          log_k 5.75
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        4609932
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ca+2 + Tartarate-2 = Ca(Tartarate)
+          log_k 2.8
+          delta_h -8.368 kJ
+          -gamma 0 0
+                    #                  Id:        1509931
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ca+2 + Tartarate-2 + H+ = CaH(Tartarate)+
+          log_k 5.86
+          delta_h -9.1211 kJ
+          -gamma 0 0
+                    #                  Id:        1509932
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Sr+2 + Tartarate-2 = Sr(Tartarate)
+          log_k 2.55
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        8009931
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:         0.00 20.0
+Sr+2 + H+ + Tartarate-2 = SrH(Tartarate)+
+          log_k 5.8949
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        8009932
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:         0.10 25.0
+Ba+2 + Tartarate-2 = Ba(Tartarate)
+          log_k 2.54
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        1009931
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ba+2 + Tartarate-2 + H+ = BaH(Tartarate)+
+          log_k 5.77
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        1009932
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Na+ + Tartarate-2 = Na(Tartarate)-
+          log_k 0.9
+          delta_h -0.8368 kJ
+          -gamma 0 0
+                    #                  Id:        5009931
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Na+ + Tartarate-2 + H+ = NaH(Tartarate)
+          log_k 4.58
+          delta_h -2.8451 kJ
+          -gamma 0 0
+                    #                  Id:        5009932
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+K+ + Tartarate-2 = K(Tartarate)-
+          log_k 0.8
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        4109931
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+H+ + Glycine- = H(Glycine)
+          log_k 9.778
+          delta_h -44.3504 kJ
+          -gamma 0 0
+                    #                  Id:        3309941
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+2 H+ + Glycine- = H2(Glycine)+
+          log_k 12.128
+          delta_h -48.4507 kJ
+          -gamma 0 0
+                    #                  Id:        3309942
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Zn+2 + Glycine- = Zn(Glycine)+
+          log_k 5.38
+          delta_h -11.7152 kJ
+          -gamma 0 0
+                    #                  Id:        9509941
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Zn+2 + 2 Glycine- = Zn(Glycine)2
+          log_k 9.81
+          delta_h -24.2672 kJ
+          -gamma 0 0
+                    #                  Id:        9509942
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Zn+2 + 3 Glycine- = Zn(Glycine)3-
+          log_k 12.3
+          delta_h -39.748 kJ
+          -gamma 0 0
+                    #                  Id:        9509943
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Cu+2 + Glycine- = Cu(Glycine)+
+          log_k 8.57
+          delta_h -25.104 kJ
+          -gamma 0 0
+                    #                  Id:        2319941
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Cu+2 + 2 Glycine- = Cu(Glycine)2
+          log_k 15.7
+          delta_h -54.8104 kJ
+          -gamma 0 0
+                    #                  Id:        2319942
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ag+ + Glycine- = Ag(Glycine)
+          log_k 3.51
+          delta_h -19.2464 kJ
+          -gamma 0 0
+                    #                  Id:        209941
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ag+ + 2 Glycine- = Ag(Glycine)2-
+          log_k 6.89
+          delta_h -48.116 kJ
+          -gamma 0 0
+                    #                  Id:        209942
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ni+2 + Glycine- = Ni(Glycine)+
+          log_k 6.15
+          delta_h -18.828 kJ
+          -gamma 0 0
+                    #                  Id:        5409941
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ni+2 + 2 Glycine- = Ni(Glycine)2
+          log_k 11.12
+          delta_h -38.0744 kJ
+          -gamma 0 0
+                    #                  Id:        5409942
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ni+2 + 3 Glycine- = Ni(Glycine)3-
+          log_k 14.63
+          delta_h -62.3416 kJ
+          -gamma 0 0
+                    #                  Id:        5409943
+                    #        log K source:        SCD2.62
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:
+Co+2 + Glycine- = Co(Glycine)+
+          log_k 5.07
+          delta_h -12 kJ
+          -gamma 0 0
+                    #                  Id:        2009941
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.4
+                    #T and ionic strength:         0.00 25.0
+Co+2 + 2 Glycine- = Co(Glycine)2
+          log_k 9.07
+          delta_h -26 kJ
+          -gamma 0 0
+                    #                  Id:        2009942
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.4
+                    #T and ionic strength:         0.00 25.0
+Co+2 + 3 Glycine- = Co(Glycine)3-
+          log_k 11.6
+          delta_h -41 kJ
+          -gamma 0 0
+                    #                  Id:        2009943
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.4
+                    #T and ionic strength:         0.00 25.0
+Co+2 + Glycine- + H2O = CoOH(Glycine) + H+
+          log_k -5.02
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2009944
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:         0.10 25.0
+Fer+2 + Glycine- = Fer(Glycine)+
+          log_k 4.31
+          delta_h -15.0624 kJ
+          -gamma 0 0
+                    #                  Id:        2809941
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Fer+2 + 2 Glycine- = Fer(Glycine)2
+          log_k 8.29
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2809942
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Fe+3 + Glycine- = Fe(Glycine)+2
+          log_k 9.38
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2819941
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Fe+3 + Glycine- + H+ = FeH(Glycine)+3
+          log_k 11.55
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2819942
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Mn+2 + Glycine- = Mn(Glycine)+
+          log_k 3.19
+          delta_h -1.2552 kJ
+          -gamma 0 0
+                    #                  Id:        4709941
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Mn+2 + 2 Glycine- = Mn(Glycine)2
+          log_k 5.4
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        4709942
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Mg+2 + Glycine- = Mg(Glycine)+
+          log_k 2.08
+          delta_h 4.184 kJ
+          -gamma 0 0
+                    #                  Id:        4609941
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ca+2 + Glycine- = Ca(Glycine)+
+          log_k 1.39
+          delta_h -4.184 kJ
+          -gamma 0 0
+                    #                  Id:        1509941
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ca+2 + Glycine- + H+ = CaH(Glycine)+2
+          log_k 10.1
+          delta_h -35.9824 kJ
+          -gamma 0 0
+                    #                  Id:        1509942
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Sr+2 + Glycine- = Sr(Glycine)+
+          log_k 0.91
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        8009941
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:         0.00 25.0
+Ba+2 + Glycine- = Ba(Glycine)+
+          log_k 0.77
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        1009941
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+H+ + Salicylate-2 = H(Salicylate)-
+          log_k 13.7
+          delta_h -35.7732 kJ
+          -gamma 0 0
+                    #                  Id:        3309951
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+2 H+ + Salicylate-2 = H2(Salicylate)
+          log_k 16.8
+          delta_h -38.7857 kJ
+          -gamma 0 0
+                    #                  Id:        3309952
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Zn+2 + Salicylate-2 = Zn(Salicylate)
+          log_k 7.71
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        9509951
+                    #        log K source:        SCD2.62
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:
+Zn+2 + Salicylate-2 + H+ = ZnH(Salicylate)+
+          log_k 15.5
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        9509952
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Cu+2 + Salicylate-2 = Cu(Salicylate)
+          log_k 11.3
+          delta_h -17.9912 kJ
+          -gamma 0 0
+                    #                  Id:        2319951
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Cu+2 + 2 Salicylate-2 = Cu(Salicylate)2-2
+          log_k 19.3
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2319952
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Cu+2 + Salicylate-2 + H+ = CuH(Salicylate)+
+          log_k 14.8
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2319953
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ni+2 + Salicylate-2 = Ni(Salicylate)
+          log_k 8.2
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        5409951
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ni+2 + 2 Salicylate-2 = Ni(Salicylate)2-2
+          log_k 12.64
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        5409952
+                    #        log K source:        SCD2.62
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:
+Co+2 + Salicylate-2 = Co(Salicylate)
+          log_k 7.4289
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2009951
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:         0.10 20.0
+Co+2 + 2 Salicylate-2 = Co(Salicylate)2-2
+          log_k 11.8
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2009952
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:         0.10 20.0
+Fer+2 + Salicylate-2 = Fer(Salicylate)
+          log_k 7.2
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2809951
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Fer+2 + 2 Salicylate-2 = Fer(Salicylate)2-2
+          log_k 11.6
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2809952
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Fe+3 + Salicylate-2 = Fe(Salicylate)+
+          log_k 17.6
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2819951
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Fe+3 + 2 Salicylate-2 = Fe(Salicylate)2-
+          log_k 29.3
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2819952
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Mn+2 + Salicylate-2 = Mn(Salicylate)
+          log_k 6.5
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        4709951
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Mn+2 + 2 Salicylate-2 = Mn(Salicylate)2-2
+          log_k 10.1
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        4709952
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Mg+2 + Salicylate-2 = Mg(Salicylate)
+          log_k 5.76
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        4609951
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Mg+2 + Salicylate-2 + H+ = MgH(Salicylate)+
+          log_k 15.3
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        4609952
+                    #        log K source:        SCD2.62
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:
+Ca+2 + Salicylate-2 = Ca(Salicylate)
+          log_k 4.05
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        1509951
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ca+2 + Salicylate-2 + H+ = CaH(Salicylate)+
+          log_k 14.3
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        1509952
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ba+2 + Salicylate-2 + H+ = BaH(Salicylate)+
+          log_k 13.9
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        1009951
+                    #        log K source:        SCD2.62
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:
+H+ + Glutamate-2 = H(Glutamate)-
+          log_k 9.96
+          delta_h -41.0032 kJ
+          -gamma 0 0
+                    #                  Id:        3309961
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+2 H+ + Glutamate-2 = H2(Glutamate)
+          log_k 14.26
+          delta_h -43.5136 kJ
+          -gamma 0 0
+                    #                  Id:        3309962
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+3 H+ + Glutamate-2 = H3(Glutamate)+
+          log_k 16.42
+          delta_h -46.8608 kJ
+          -gamma 0 0
+                    #                  Id:        3309963
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Al+3 + Glutamate-2 + H+ = AlH(Glutamate)+2
+          log_k 13.07
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        309961
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Zn+2 + Glutamate-2 = Zn(Glutamate)
+          log_k 6.2
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        9509961
+                    #        log K source:        SCD2.62
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:
+Zn+2 + 2 Glutamate-2 = Zn(Glutamate)2-2
+          log_k 9.13
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        9509962
+                    #        log K source:        SCD2.62
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:
+Zn+2 + 3 Glutamate-2 = Zn(Glutamate)3-4
+          log_k 9.8
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        9509963
+                    #        log K source:        SCD2.62
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:
+Cu+2 + Glutamate-2 = Cu(Glutamate)
+          log_k 9.17
+          delta_h -20.92 kJ
+          -gamma 0 0
+                    #                  Id:        2319961
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Cu+2 + 2 Glutamate-2 = Cu(Glutamate)2-2
+          log_k 15.78
+          delta_h -48.116 kJ
+          -gamma 0 0
+                    #                  Id:        2319962
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Cu+2 + Glutamate-2 + H+ = CuH(Glutamate)+
+          log_k 13.3
+          delta_h -28.0328 kJ
+          -gamma 0 0
+                    #                  Id:        2319963
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ag+ + Glutamate-2 = Ag(Glutamate)-
+          log_k 4.22
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        209961
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ag+ + 2 Glutamate-2 = Ag(Glutamate)2-3
+          log_k 7.36
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        209962
+                    #        log K source:        SCD2.62
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:
+2 Ag+ + Glutamate-2 = Ag2(Glutamate)
+          log_k 3.4
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        209963
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ni+2 + Glutamate-2 = Ni(Glutamate)
+          log_k 6.47
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        5409961
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ni+2 + 2 Glutamate-2 = Ni(Glutamate)2-2
+          log_k 10.7
+          delta_h -30.9616 kJ
+          -gamma 0 0
+                    #                  Id:        5409962
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Co+2 + Glutamate-2 = Co(Glutamate)
+          log_k 5.4178
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2009961
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:         0.10 25.0
+Co+2 + 2 Glutamate-2 = Co(Glutamate)2-2
+          log_k 8.7178
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2009962
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:         0.10 25.0
+Mn+2 + Glutamate-2 = Mn(Glutamate)
+          log_k 4.95
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        4709961
+                    #        log K source:        SCD2.62
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:
+Mn+2 + 2 Glutamate-2 = Mn(Glutamate)2-2
+          log_k 8.48
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        4709962
+                    #        log K source:        SCD2.62
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:
+Mg+2 + Glutamate-2 = Mg(Glutamate)
+          log_k 2.8
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        4609961
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ca+2 + Glutamate-2 = Ca(Glutamate)
+          log_k 2.06
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        1509961
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ca+2 + Glutamate-2 + H+ = CaH(Glutamate)+
+          log_k 11.13
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        1509962
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Sr+2 + Glutamate-2 = Sr(Glutamate)
+          log_k 2.2278
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        8009961
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:         0.10 25.0
+Ba+2 + Glutamate-2 = Ba(Glutamate)
+          log_k 2.14
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        1009961
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+H+ + Phthalate-2 = H(Phthalate)-
+          log_k 5.408
+          delta_h 2.1757 kJ
+          -gamma 0 0
+                    #                  Id:        3309971
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+2 H+ + Phthalate-2 = H2(Phthalate)
+          log_k 8.358
+          delta_h 4.8534 kJ
+          -gamma 0 0
+                    #                  Id:        3309972
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Al+3 + Phthalate-2 = Al(Phthalate)+
+          log_k 4.56
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        309971
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Al+3 + 2 Phthalate-2 = Al(Phthalate)2-
+          log_k 7.2
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        309972
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Zn+2 + Phthalate-2 = Zn(Phthalate)
+          log_k 2.91
+          delta_h 13.3888 kJ
+          -gamma 0 0
+                    #                  Id:        9509971
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Zn+2 + 2 Phthalate-2 = Zn(Phthalate)2-2
+          log_k 4.2
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        9509972
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Cu+2 + Phthalate-2 = Cu(Phthalate)
+          log_k 4.02
+          delta_h 8.368 kJ
+          -gamma 0 0
+                    #                  Id:        2319971
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Cu+2 + Phthalate-2 + H+ = CuH(Phthalate)+
+          log_k 7.1
+          delta_h 3.8493 kJ
+          -gamma 0 0
+                    #                  Id:        2319970
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Cu+2 + 2 Phthalate-2 = Cu(Phthalate)2-2
+          log_k 5.3
+          delta_h 15.8992 kJ
+          -gamma 0 0
+                    #                  Id:        2319972
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ni+2 + Phthalate-2 = Ni(Phthalate)
+          log_k 2.95
+          delta_h 7.5312 kJ
+          -gamma 0 0
+                    #                  Id:        5409971
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ni+2 + Phthalate-2 + H+ = NiH(Phthalate)+
+          log_k 6.6
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        5409972
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Co+2 + Phthalate-2 = Co(Phthalate)
+          log_k 2.83
+          delta_h 7.9 kJ
+          -gamma 0 0
+                    #                  Id:        2009971
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.4
+                    #T and ionic strength:         0.00 25.0
+Co+2 + H+ + Phthalate-2 = CoH(Phthalate)+
+          log_k 7.227
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        2009972
+                    #        log K source:        NIST46.4
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:         0.50 25.0
+Mn+2 + Phthalate-2 = Mn(Phthalate)
+          log_k 2.74
+          delta_h 10.0416 kJ
+          -gamma 0 0
+                    #                  Id:        4709971
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Mg+2 + Phthalate-2 = Mg(Phthalate)
+          log_k 2.49
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        4609971
+                    #        log K source:        SCD2.62
+                    #      Delta H source:        SCD2.62
+                    #T and ionic strength:
+Ca+2 + Phthalate-2 = Ca(Phthalate)
+          log_k 2.45
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        1509970
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ca+2 + Phthalate-2 + H+ = CaH(Phthalate)+
+          log_k 6.43
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        1509971
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Ba+2 + Phthalate-2 = Ba(Phthalate)
+          log_k 2.33
+          delta_h 0 kJ
+          -gamma 0 0
+                    #                  Id:        1009971
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+Na+ + Phthalate-2 = Na(Phthalate)-
+          log_k 0.8
+          delta_h 4.184 kJ
+          -gamma 0 0
+                    #                  Id:        5009970
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+K+ + Phthalate-2 = K(Phthalate)-
+          log_k 0.7
+          delta_h 3.7656 kJ
+          -gamma 0 0
+                    #                  Id:        4109971
+                    #        log K source:        NIST46.2
+                    #      Delta H source:        NIST46.2
+                    #T and ionic strength:
+
+PHASES
+Cu(OH)2
+          Cu(OH)2 + 2 H+ = Cu+2 + 2 H2O
+          log_k 8.674
+          delta_h -56.42 kJ
+Fe(OH)2
+          Fer(OH)2 + 2 H+ = Fer+2 + 2 H2O
+          log_k 13.564
+          delta_h -0 kJ
+Ferrihydrite
+          Fe(OH)3 + 3 H+ = Fe+3 + 3 H2O
+          log_k 3.191
+          delta_h -73.374 kJ
+Al(OH)3(am)
+          Al(OH)3 + 3 H+ = Al+3 + 3 H2O
+          log_k 10.8
+          delta_h -111 kJ
+Zn(OH)2(am)
+          Zn(OH)2 + 2 H+ = Zn+2 + 2 H2O
+          log_k 12.474
+          delta_h -80.62 kJ
+Ni(OH)2
+          Ni(OH)2 + 2 H+ = Ni+2 + 2 H2O
+          log_k 12.794
+          delta_h -95.96 kJ
+Co(OH)2
+          Co(OH)2 + 2 H+ = Co+2 + 2 H2O
+          log_k 13.094
+          delta_h -0 kJ
+Pyrochroite
+          Mn(OH)2 + 2 H+ = Mn+2 + 2 H2O
+          log_k 15.194
+          delta_h -97.0099 kJ
+Brucite
+          Mg(OH)2 + 2 H+ = Mg+2 + 2 H2O
+          log_k 16.844
+          delta_h -113.996 kJ
+Portlandite
+          Ca(OH)2 + 2 H+ = Ca+2 + 2 H2O
+          log_k 22.804
+          delta_h -128.62 kJ
+Ba(OH)2:8H2O
+          Ba(OH)2:8H2O + 2 H+ = Ba+2 + 10 H2O
+          log_k 24.394
+          delta_h -54.32 kJ
+Ag2O
+          Ag2O + 2 H+ = 2 Ag+ + H2O
+          log_k 12.574
+          delta_h -45.62 kJ
+Cerargyrite
+          AgCl = Ag+ + Cl-
+          log_k -9.75
+          delta_h 65.2 kJ
+Bromyrite
+          AgBr = Ag+ + Br-
+          log_k -12.3
+          delta_h 84.5 kJ
+Iodyrite
+          AgI = Ag+ + I-
+          log_k -16.08
+          delta_h 110 kJ
+Gypsum
+          CaSO4:2H2O = Ca+2 + SO4-2 + 2 H2O
+          log_k -4.61
+          delta_h 1 kJ
+Celestite
+          SrSO4 = Sr+2 + SO4-2
+          log_k -6.62
+          delta_h 2 kJ
+Barite
+          BaSO4 = Ba+2 + SO4-2
+          log_k -9.98
+          delta_h 23 kJ
+Ag2SO4
+          Ag2SO4 = 2 Ag+ + SO4-2
+          log_k -4.82
+          delta_h 17 kJ
+Calcite
+          CaCO3 = Ca+2 + CO3-2
+          log_k -8.48
+          delta_h -8 kJ
+Nesquehonite
+          MgCO3:3H2O = Mg+2 + CO3-2 + 3 H2O
+          log_k -4.67
+          delta_h -24.2212 kJ
+Strontianite
+          SrCO3 = Sr+2 + CO3-2
+          log_k -9.27
+          delta_h -0 kJ
+Witherite
+          BaCO3 = Ba+2 + CO3-2
+          log_k -8.57
+          delta_h 4 kJ
+Smithsonite
+          ZnCO3 = Zn+2 + CO3-2
+          log_k -10
+          delta_h -15.84 kJ
+Malachite
+          Cu2(OH)2CO3 + 2 H+ = 2 Cu+2 + 2 H2O + CO3-2
+          log_k -5.306
+          delta_h 76.38 kJ
+Siderite
+          FerCO3 = Fer+2 + CO3-2
+          log_k -10.24
+          delta_h -16 kJ
+Rhodochrosite
+          MnCO3 = Mn+2 + CO3-2
+          log_k -10.58
+          delta_h -1.88 kJ
+NiCO3
+          NiCO3 = Ni+2 + CO3-2
+          log_k -6.87
+          delta_h -41.589 kJ
+CoCO3
+          CoCO3 = Co+2 + CO3-2
+          log_k -9.98
+          delta_h -12.7612 kJ
+Ag2CO3
+          Ag2CO3 = 2 Ag+ + CO3-2
+          log_k -11.09
+          delta_h 42.15 kJ
+Ag3PO4
+          Ag3PO4 = 3 Ag+ + PO4-3
+          log_k -17.59
+          delta_h -0 kJ
+Zn3(PO4)2:4H2O
+          Zn3(PO4)2:4H2O = 3 Zn+2 + 2 PO4-3 + 4 H2O
+          log_k -35.42
+          delta_h -0 kJ
+Cu3(PO4)2:3H2O
+          Cu3(PO4)2:3H2O = 3 Cu+2 + 2 PO4-3 + 3 H2O
+          log_k -35.12
+          delta_h -0 kJ
+Vivianite
+          Fer3(PO4)2:8H2O = 3 Fer+2 + 2 PO4-3 + 8 H2O
+          log_k -36
+          delta_h -0 kJ
+Strengite
+          FePO4:2H2O = Fe+3 + PO4-3 + 2 H2O
+          log_k -26.4
+          delta_h -9.3601 kJ
+Ni3(PO4)2
+          Ni3(PO4)2 = 3 Ni+2 + 2 PO4-3
+          log_k -31.3
+          delta_h -0 kJ
+Co3(PO4)2
+          Co3(PO4)2 = 3 Co+2 + 2 PO4-3
+          log_k -34.6877
+          delta_h -0 kJ
+CoHPO4
+          CoHPO4 = Co+2 + PO4-3 + H+
+          log_k -19.0607
+          delta_h -0 kJ
+Mn3(PO4)2
+          Mn3(PO4)2 = 3 Mn+2 + 2 PO4-3
+          log_k -23.827
+          delta_h 8.8701 kJ
+MnHPO4
+          MnHPO4 = Mn+2 + PO4-3 + H+
+          log_k -25.4
+          delta_h -0 kJ
+Mg3(PO4)2
+          Mg3(PO4)2 = 3 Mg+2 + 2 PO4-3
+          log_k -23.28
+          delta_h -0 kJ
+MgHPO4:3H2O
+          MgHPO4:3H2O = Mg+2 + H+ + PO4-3 + 3 H2O
+          log_k -18.175
+          delta_h -0 kJ
+CaHPO4:2H2O
+          CaHPO4:2H2O = Ca+2 + H+ + PO4-3 + 2 H2O
+          log_k -18.995
+          delta_h 23 kJ
+Hydroxylapatite
+          Ca5(PO4)3OH + H+ = 5 Ca+2 + 3 PO4-3 + H2O
+          log_k -44.333
+          delta_h -0 kJ
+SrHPO4
+          SrHPO4 = Sr+2 + H+ + PO4-3
+          log_k -19.295
+          delta_h -0 kJ
+BaHPO4
+          BaHPO4 = Ba+2 + H+ + PO4-3
+          log_k -19.775
+          delta_h -0 kJ
+CO2(g)
+          CO2 + H2O = 2 H+ + CO3-2
+          log_k -18.147
+          delta_h 4.06 kJ
+
+END

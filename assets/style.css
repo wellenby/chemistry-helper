@@ -1,0 +1,70 @@
+/* Native controls and system font with a small violet accent palette. */
+window { --ink: #292738; --violet: #6841cf; --soft: #e7dfff;
+         --surface: #f8f8fc; --panel: #f1f0f8; --line: #e5e4ec; }
+window.dark { --ink: #f3efff; --violet: #baa3ff; --soft: #483969;
+              --surface: #222127; --panel: #292831; --line: #43414c; }
+window:not(.contrast) { background: var(--surface); color: var(--ink); }
+window:not(.contrast) .side { background: var(--panel); color: var(--ink); }
+window:not(.contrast) .side headerbar, window:not(.contrast) headerbar { background: transparent; }
+.brand { margin-left: 5px; }
+.brand-name { font-weight: 750; font-size: 1.12em; letter-spacing: -0.3px; }
+.section-title { margin: 16px 22px 6px; font-size: .94em; opacity: .67; }
+.nav-rule { margin: 12px 19px; opacity: .7; }
+.nav-button { margin: 2px 12px; padding: 6px 13px; border-radius: 12px; min-height: 30px; }
+.nav-label { font-weight: 550; font-size: 1.05em; }
+window:not(.contrast) .nav-button:checked { background: var(--soft); color: var(--violet); }
+.nav-button:checked .nav-label { font-weight: 750; }
+.count { font-size: .9em; font-weight: 700; background: alpha(currentColor,.1);
+         border-radius: 16px; padding: 1px 7px; }
+.hero { border-radius: 18px; color: #302352; }
+.dark .hero { color: #faf6ff; }
+.hero-copy { margin: 6px 0 6px 28px; }
+.hero-heading { font-size: 2.45em; font-weight: 770; letter-spacing: -1px; }
+.hero-subtitle { font-size: 1.07em; font-weight: 500; opacity: .80; }
+.block-title { font-size: 1.23em; font-weight: 750; letter-spacing: -.3px; }
+.action-text { color: var(--violet); font-weight: 700; }
+.card { border-radius: 15px; }
+window:not(.contrast) .card { box-shadow: 0 0 0 1px var(--line), 0 2px 5px rgba(27,20,60,.045); }
+window.dark:not(.contrast) .card { background: #302f38; }
+.selectors { padding: 0 1px; }
+.select-row { padding: 5px 16px 5px 18px; min-height: 48px; }
+.select-row > label { font-weight: 500; font-size: 1.02em; }
+.select-row dropdown > button { border-radius: 9px; min-height: 26px; }
+.inset { margin-left: 18px; margin-right: 18px; opacity: .65; }
+.muted { opacity: .69; }
+.numeric { font-feature-settings: "tnum"; margin-right: 4px; }
+.result { padding: 18px 22px 11px; }
+.formula { color: var(--violet); font-size: 2.65em; font-weight: 720; letter-spacing: -.9px; }
+.formula.long { font-size: 1.9em; }
+.compound { font-size: 1.28em; font-weight: 750; letter-spacing: -.25px; }
+.body-note { font-size: 1.02em; opacity: .78; line-height: 1.38; margin-top: 2px; }
+.details { margin-left: -10px; padding-left: 10px; }
+.favorite { color: #e59913; }
+.dark .favorite { color: #ffcd55; }
+.empty { padding: 25px; }
+.scale-card { padding: 17px 22px 20px; }
+.reading { font-weight: 750; background: var(--soft); color: var(--violet);
+           border-radius: 20px; padding: 4px 11px; font-feature-settings: "tnum"; }
+.dialog-body { padding: 10px 24px 20px; }
+.matches { margin: 1px 16px 16px; }
+#small-hero-heading { font-size: 1.65em; font-weight: 750; letter-spacing: -.6px; }
+.mass-line { padding-top: 12px; margin-top: 6px; border-top: 1px solid var(--line); }
+.stock { padding: 14px 18px 17px; }
+.stock dropdown > button { border-radius: 9px; }
+.stock-name { font-size: 1.12em; font-weight: 700; }
+.initial { font-weight: 800; border-radius: 25px; padding: 5px 10px; }
+.initial.a { background: #d3f6eb; color: #07695e; }
+.initial.b { background: #ffe1ed; color: #af205e; }
+.dark .initial.a { background: #124e4c; color: #8af4d6; }
+.dark .initial.b { background: #612940; color: #ffb6d2; }
+.entry-caption { font-size: .92em; opacity: .73; }
+.entry-number { font-feature-settings: "tnum"; border-radius: 9px; padding: 4px 10px; }
+.lab-block { padding: 19px 21px; }
+.lab-number { color: var(--violet); font-size: 2em; font-weight: 760; }
+.equation { font-size: 1.16em; font-weight: 650; }
+.lab-rule { margin: 5px 0; opacity: .65; }
+.warning-note { font-size: .94em; line-height: 1.27; }
+.error-box { padding: 16px; }
+window:not(.contrast) button.primary { background-color: #7047d5; color: white; }
+window:not(.contrast) button.primary:hover { background-color: #8056e4; }
+.bench-title { font-size: 1.95em; font-weight: 780; letter-spacing: -.65px; }
